@@ -155,10 +155,10 @@
     "yacl3.config.yo_relics:common_config.crimsonCovenantRingHealthReduction": "Crimson Covenant, Health Reduction",
 
 
-    "yacl3.config.yo_relics:client_config.category.client.group.gui": "Интерфейс",
+    "yacl3.config.yo_relics:client_config.category.client.group.gui": "GUI",
 
-    "yacl3.config.yo_relics:client_config.cooldownBarsEnabled": "Полосы перезарядки",
-    "yacl3.config.yo_relics:client_config.timeLeftOnCooldownBars": "Оставшееся время над полосами",
+    "yacl3.config.yo_relics:client_config.cooldownBarsEnabled": "Cooldown Bars",
+    "yacl3.config.yo_relics:client_config.timeLeftOnCooldownBars": "Remaining Time Above Them",
 
     
     "message.yo_relics.not_enough_experience": "Not enough experience!",
