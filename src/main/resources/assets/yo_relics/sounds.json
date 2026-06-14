@@ -1,0 +1,24 @@
+{
+  "dash": {
+    "sounds": [
+      { "name": "yo_relics:dash_1" },
+      { "name": "yo_relics:dash_2" },
+      { "name": "yo_relics:dash_3" }
+    ]
+  },
+  "rage_filled": {
+    "sounds": [
+      { "name": "yo_relics:rage_filled" }
+    ]
+  },
+  "rage_used": {
+    "sounds": [
+      { "name": "yo_relics:rage_used" }
+    ]
+  },
+  "crimson_covenant_ring_equipped": {
+    "sounds": [
+      { "name": "yo_relics:crimson_covenant_ring_equipped" }
+    ]
+  }
+}

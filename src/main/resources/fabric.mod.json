@@ -1,0 +1,49 @@
+{
+    "schemaVersion": 1,
+    "id": "yo_relics",
+    "version": "${version}",
+    "name": "Yori3o's Relics 'n Jewelry",
+    "description": "Adds various accessories, relics, spellbooks, etc.",
+    "authors": [
+        "Yori3o"
+    ],
+    "contact": {
+        "homepage": "https://modrinth.com/mod/yori3os-relics",
+        "sources": "https://github.com/yori3o/Yori3os-Relics-n-Jewelry",
+        "issues": "https://github.com/yori3o/Yori3os-Relics-n-Jewelry/issues"
+    },
+    "license": "MIT License",
+    "icon": "logo.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.yori3o.yo_relics.fabric.YoRelicsFabric"
+        ],
+        "client": [
+            "com.yori3o.yo_relics.fabric.YoRelicsFabricClient"
+        ],
+        "modmenu": [
+            "com.yori3o.yo_relics.fabric.ModMenuIntegration"
+        ]
+    },
+    "mixins": [
+        "yo_relics.mixins.json"
+    ],
+    "depends": {
+        "minecraft": ">=26.1",
+        "fabric-api": "*",
+        "trinkets_updated": "*",
+        "yet_another_config_lib_v3": "*"
+    },
+    "suggests": {
+        "puffish_attributes": "*"
+    },
+    "custom": {
+        "modmenu": {
+            "links": {
+                "modmenu.modrinth":"https://modrinth.com/mod/yori3os-relics",
+                "modmenu.donate":"https://sprightly-smakager-c8e2b1.netlify.app"
+            }
+        }
+    }
+}

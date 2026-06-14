@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "minecraft:gold_ingot",
+    "B": "minecraft:emerald"
+  },
+  "pattern": [
+    " B ",
+    "A A",
+    " A "
+  ],
+  "result": {
+    "count": 1,
+    "id": "yo_relics:emerald_ring"
+  }
+}

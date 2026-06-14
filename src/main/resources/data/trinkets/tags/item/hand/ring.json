@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "yo_relics:netherite_ring",
+    "yo_relics:emerald_ring",
+    "yo_relics:diamond_ring",
+    "yo_relics:amethyst_ring",
+    "yo_relics:quartz_ring",
+    "yo_relics:crimson_covenant_ring"
+  ]
+}
