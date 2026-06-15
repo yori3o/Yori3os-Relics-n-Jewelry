@@ -1,0 +1,21 @@
+{
+  "target": ["yo_relics:witch_vial"],
+  "render": [
+    {
+      "type": "item",
+      "model_part": "body",
+      "transformation": {
+        "translation": [-0.15, -0.255, 0.145],
+        "scale": [0.35, 0.35, 0.7],
+        "left_rotation": {
+          "axis": [0, 0, 0],
+          "angle": 0
+        },
+        "right_rotation": {
+          "axis": [0, 0, 0],
+          "angle": 0
+        }
+      }
+    }
+  ]
+}
