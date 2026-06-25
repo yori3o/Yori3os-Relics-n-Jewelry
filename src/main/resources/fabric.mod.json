@@ -36,7 +36,8 @@
         "yet_another_config_lib_v3": "*"
     },
     "suggests": {
-        "puffish_attributes": "*"
+        "puffish_attributes": "*",
+        "geckolib": "*"
     },
     "custom": {
         "modmenu": {

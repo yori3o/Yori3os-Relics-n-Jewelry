@@ -200,7 +200,7 @@ public class CommonConfig {
     @AutoGen(group = "spellbooks", category = "common")
     @IntSlider(min = 0, max = 10, step = 1)
     @SerialEntry
-    public int fireSpellDamage = 3;
+    public int fireSpellDamage = 5;
 
 
     @AutoGen(group = "spellbooks", category = "common")
@@ -216,7 +216,7 @@ public class CommonConfig {
     @AutoGen(group = "spellbooks", category = "common")
     @IntSlider(min = 0, max = 10, step = 1)
     @SerialEntry
-    public int frostySpellDamage = 5;
+    public int frostySpellDamage = 6;
 
 
     @AutoGen(group = "spellbooks", category = "common")
@@ -232,7 +232,7 @@ public class CommonConfig {
     @AutoGen(group = "spellbooks", category = "common")
     @IntSlider(min = 0, max = 10, step = 1)
     @SerialEntry
-    public int natureSpellDamage = 8;
+    public int natureSpellDamage = 9;
 
 
     @AutoGen(group = "crimson_covenant_ring", category = "common")

@@ -24,7 +24,7 @@ public class ArmorTier {
         ArmorType.HELMET, 2, 
         ArmorType.BODY, 6
     ));
-    public static final ResourceKey<EquipmentAsset> MAGE_ARMOR_ASSET = ResourceKey.create(EquipmentAssets.ROOT_ID, Identifier.fromNamespaceAndPath("yo_relics", "mage"));
+    public static final ResourceKey<EquipmentAsset> MAGE_ARMOR_ASSET = ResourceKey.create(EquipmentAssets.ROOT_ID, Identifier.fromNamespaceAndPath("yo_relics", "mage_hat"));
     
   
   public static void register() {}
