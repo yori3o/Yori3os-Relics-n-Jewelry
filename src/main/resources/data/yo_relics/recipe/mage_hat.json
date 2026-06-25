@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "minecraft:leather_helmet",
+    "B": "minecraft:amethyst_shard",
+    "C": "minecraft:glowstone_dust"
+  },
+  "pattern": [
+    " C ",
+    "BAB",
+    " C "
+  ],
+  "result": {
+    "count": 1,
+    "id": "yo_relics:mage_hat"
+  }
+}

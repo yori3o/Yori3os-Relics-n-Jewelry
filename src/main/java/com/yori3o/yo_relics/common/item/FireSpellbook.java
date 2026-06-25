@@ -24,7 +24,7 @@ public class FireSpellbook extends SpellbookItem {
             CommonConfig.HANDLER.instance().fireSpellCooldown,
             CommonConfig.HANDLER.instance().fireSpellXpCost,
             "fire",
-            AttributeRegistry.FIRE_SPELL_DAMAGE
+            AttributeRegistry.SPELL_DAMAGE
         );
     }
 }

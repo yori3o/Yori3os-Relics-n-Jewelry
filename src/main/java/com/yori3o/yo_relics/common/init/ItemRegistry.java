@@ -3,14 +3,23 @@ package com.yori3o.yo_relics.common.init;
 
 import com.yori3o.yo_relics.common.YoRelics;
 import com.yori3o.yo_relics.common.item.*;
+import com.yori3o.yo_relics.common.item.armor.ArmorTier;
+import com.yori3o.yo_relics.common.item.armor.MageHatGeckolib;
 import com.yori3o.yo_relics.common.item.type.SpellbookItem;
+import com.yori3o.yo_relics.impl.PlatformUtil;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.Identifier;
+import net.minecraft.world.entity.EquipmentSlotGroup;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier.Operation;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.component.ItemAttributeModifiers;
+import net.minecraft.world.item.equipment.ArmorType;
 
 
 
@@ -95,11 +104,15 @@ public class ItemRegistry {
             new WaterWalkingBoots(new Item.Properties().setId(ResourceKey.create(BuiltInRegistries.ITEM.key(), Identifier.fromNamespaceAndPath("yo_relics", "water_walking_boots")))
             .stacksTo(1).rarity(Rarity.RARE))
     );
-
     public static final Item CELESTIAL_AEGIS =  register(
             Identifier.fromNamespaceAndPath(YoRelics.MOD_ID, "celestial_aegis"),
             new CelestialAegis(new Item.Properties().setId(ResourceKey.create(BuiltInRegistries.ITEM.key(), Identifier.fromNamespaceAndPath("yo_relics", "celestial_aegis")))
             .stacksTo(1).rarity(Rarity.EPIC).fireResistant())
+    );
+    public static final Item ANCIENT_WISDOM =  register(
+            Identifier.fromNamespaceAndPath(YoRelics.MOD_ID, "ancient_wisdom"),
+            new AncientWisdom(new Item.Properties().setId(ResourceKey.create(BuiltInRegistries.ITEM.key(), Identifier.fromNamespaceAndPath("yo_relics", "ancient_wisdom")))
+            .stacksTo(1).rarity(Rarity.RARE))
     );
 
 
@@ -141,6 +154,8 @@ public class ItemRegistry {
                 .stacksTo(1).rarity(Rarity.RARE)
             )
     );
+
+    public static final Item MAGE_HAT = registerMageHat();
     
 
     private static Item register(Identifier id, Item item) {
@@ -152,5 +167,39 @@ public class ItemRegistry {
 
     public static void register() {
         
+    }
+
+    private static Item registerMageHat() {
+        Identifier id = Identifier.fromNamespaceAndPath(YoRelics.MOD_ID, "mage_hat");
+
+        Item.Properties properties = new Item.Properties()
+            .setId(ResourceKey.create(BuiltInRegistries.ITEM.key(), Identifier.fromNamespaceAndPath("yo_relics", "mage_hat")))
+            .humanoidArmor(ArmorTier.MAGE, ArmorType.HELMET)
+            .attributes(ItemAttributeModifiers.builder()
+                .add(Attributes.ARMOR, 
+                    new AttributeModifier(Identifier.fromNamespaceAndPath("yo_relics", "armor_mage_hat"), 2, Operation.ADD_VALUE), 
+                    EquipmentSlotGroup.HEAD
+                )
+                .add(AttributeRegistry.SPELL_DAMAGE, 
+                    new AttributeModifier(Identifier.fromNamespaceAndPath("yo_relics", "spell_damage_mage_hat"), 0.15, Operation.ADD_MULTIPLIED_TOTAL), 
+                    EquipmentSlotGroup.HEAD
+                )
+                .add(AttributeRegistry.SPELL_COOLDOWN, 
+                    new AttributeModifier(Identifier.fromNamespaceAndPath("yo_relics", "spell_cooldown_mage_hat"), -0.1, Operation.ADD_MULTIPLIED_TOTAL), 
+                    EquipmentSlotGroup.HEAD
+                )
+                .build()
+            );
+
+        Item registered;
+
+        if (PlatformUtil.isModLoaded("geckolib")) {
+            registered = Registry.register(BuiltInRegistries.ITEM, id, new MageHatGeckolib(properties));
+        } else {
+            registered = Registry.register(BuiltInRegistries.ITEM, id, new Item(properties));
+        }
+        
+
+        return registered;
     }
 }

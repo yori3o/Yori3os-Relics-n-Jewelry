@@ -32,10 +32,10 @@ public class FireSpell {
             
             if (entity.distanceTo(player) <= RADIUS) {
 
-                float damage = (float)(player.getAttributeValue(AttributeRegistry.FIRE_SPELL_DAMAGE));
+                float damage = (float)(/*player.getAttributeValue(AttributeRegistry.FIRE_SPELL_DAMAGE) + */player.getAttributeValue(AttributeRegistry.SPELL_DAMAGE));
 
                 entity.hurtServer((ServerLevel)player.level(), player.damageSources().source(DamageTypes.YO_RELICS_FIRE_SPELL, player), damage);
-                entity.setRemainingFireTicks(100);
+                entity.setRemainingFireTicks(80);
             }
         }
     }

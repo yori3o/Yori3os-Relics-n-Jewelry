@@ -48,6 +48,7 @@ public class CreativeTabRegistry {
             itemGroup.accept(ItemRegistry.VOID_AMULET);
             itemGroup.accept(ItemRegistry.FALLEN_ARCHER_QUIVER);
             itemGroup.accept(ItemRegistry.WATER_WALKING_BOOTS);
+            itemGroup.accept(ItemRegistry.ANCIENT_WISDOM);
             
             itemGroup.accept(ItemRegistry.NETHERITE_SHIELD);
             itemGroup.accept(ItemRegistry.FROSTY_SHIELD);
@@ -57,6 +58,8 @@ public class CreativeTabRegistry {
             itemGroup.accept(ItemRegistry.FIRE_SPELLBOOK);
             itemGroup.accept(ItemRegistry.FROSTY_SPELLBOOK);
             itemGroup.accept(ItemRegistry.NATURE_SPELLBOOK);
+
+            itemGroup.accept(ItemRegistry.MAGE_HAT);
             
             itemGroup.accept(ItemRegistry.CRIMSON_COVENANT_RING);
             

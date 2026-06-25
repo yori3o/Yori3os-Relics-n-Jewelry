@@ -66,13 +66,11 @@ public class SunAmulet extends Item implements TrinketCallback {
 
         if (isHardMode) {
              consumer.accept(
-                AttributeRegistry.NATURE_SPELL_DAMAGE,
-                new AttributeModifier(id.withSuffix("yo_relics/nature_spell_damage_sun_amulet"), CommonConfig.HANDLER.instance().sunAmuletNatureSpellDamageBonus, Operation.ADD_MULTIPLIED_TOTAL)
+                AttributeRegistry.SPELL_DAMAGE,
+                new AttributeModifier(id.withSuffix("yo_relics/spell_damage_sun_amulet"), CommonConfig.HANDLER.instance().sunAmuletSpellDamageBonus, Operation.ADD_MULTIPLIED_TOTAL)
             );
         }
-
-         
-
+        
     }
 
 

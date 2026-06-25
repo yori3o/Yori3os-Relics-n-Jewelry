@@ -105,7 +105,7 @@ public class Events {
     public static void giveCrimsonCovenantRing(Player player) {
         if (!((PlayerCustomData) player).isCrimsonCovenantRingWasReceived()) {
             player.addItem(new ItemStack(ItemRegistry.CRIMSON_COVENANT_RING));
-            ((PlayerCustomData) player).setCrimsonCovenantRingWasReceived(true); 
+            ((PlayerCustomData) player).setCrimsonCovenantRingWasReceived(true);
         }
     }
 

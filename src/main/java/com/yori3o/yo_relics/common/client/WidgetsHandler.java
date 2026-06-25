@@ -13,6 +13,7 @@ public class WidgetsHandler {
     public static final Integer DASH_BAR_ID = 2;
     public static final Integer RAGE_BAR_ID = 3;
     public static final Integer SPELL_BAR_ID = 4;
+    public static final Integer WATER_BAR_ID = 5;
 
     public static void setActiveVoidWidget(boolean bool) {
         CooldownHandler.voidBarActive = bool;

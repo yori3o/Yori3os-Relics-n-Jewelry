@@ -34,12 +34,12 @@ public class FrostySpell {
             
             if (entity.distanceTo(player) <= RADIUS) {
 
-                float damage = (float)(player.getAttributeValue(AttributeRegistry.FROSTY_SPELL_DAMAGE));
+                float damage = (float)(/*player.getAttributeValue(AttributeRegistry.FROSTY_SPELL_DAMAGE) + */player.getAttributeValue(AttributeRegistry.SPELL_DAMAGE));
 
                 entity.hurtServer((ServerLevel)player.level(), player.damageSources().source(DamageTypes.YO_RELICS_FROSTY_SPELL, player), damage);
                 entity.addEffect(new MobEffectInstance(
                     EffectRegistry.FREEZE,
-                    180,                  // Длительность в тиках (20 тиков = 1 секунда)
+                    160,                  // Длительность в тиках (20 тиков = 1 секунда)
                     6,                    // Уровень (0-255)
                     false,                // Скрывать ли частицы
                     true

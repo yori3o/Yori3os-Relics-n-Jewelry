@@ -26,12 +26,12 @@ public class NatureSpell {
 
             if (isInNatureCylinder(player, entity, range, radius)) {
 
-                float damage = (float)(player.getAttributeValue(AttributeRegistry.NATURE_SPELL_DAMAGE));
+                float damage = (float)(/*player.getAttributeValue(AttributeRegistry.NATURE_SPELL_DAMAGE) + */player.getAttributeValue(AttributeRegistry.SPELL_DAMAGE));
 
                 entity.hurtServer((ServerLevel)player.level(), player.damageSources().source(DamageTypes.YO_RELICS_NATURE_SPELL, player), damage);
                 entity.addEffect(new MobEffectInstance(
                     MobEffects.POISON,
-                    140,
+                    120,
                     0,
                     false,
                     true

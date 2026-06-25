@@ -24,8 +24,11 @@
     "item.yo_relics.fallen_archer_quiver.desc_pa_suggest": "For additional functionality, it is recommended to install the §lPufferfish's Attributes §rmod.",
 
     "item.yo_relics.water_walking_boots": "Water walking boots",
-    "item.yo_relics.water_walking_boots.desc": "Allows you to walk on water.",
+    "item.yo_relics.water_walking_boots.desc": "Allows you to walk on water, but not to run.",
     "item.yo_relics.water_walking_boots.desc_2": "Press %s to dive underwater.",
+  
+  "item.yo_relics.ancient_wisdom": "Ancient Wisdom",
+  "item.yo_relics.ancient_wisdom.desc": "Casting spells no longer costs experience.",
 
 
     "item.yo_relics.fire_spellbook": "Fire Spellbook",
@@ -126,7 +129,7 @@
     "yacl3.config.yo_relics:common_config.fallenArcherQuiverStealthBonus": "Fallen Archer's Quiver, Stealth",
     "yacl3.config.yo_relics:common_config.fallenArcherQuiverSaveArrowChance": "Fallen Archer's Quiver, Chance to Save Arrow",
 
-    "yacl3.config.yo_relics:common_config.sunAmuletNatureSpellDamageBonus": "Sun Amulet, Nature Spell Damage",
+    "yacl3.config.yo_relics:common_config.sunAmuletSpellDamageBonus": "Sun Amulet, Spell Damage",
     "yacl3.config.yo_relics:common_config.hunterBeltArmorBonus": "Hunter Belt, Armor",
     "yacl3.config.yo_relics:common_config.hunterBeltLootingChanceBonus": "Hunter Belt, Increased Loot Chance",
     "yacl3.config.yo_relics:common_config.reinforcedHunterBeltArmorBonus": "Reinforced Hunter Belt, Armor",
@@ -138,6 +141,8 @@
 
     "yacl3.config.yo_relics:common_config.voidAmuletCooldown": "Void Amulet, Cooldown",
     "yacl3.config.yo_relics:common_config.voidAmuletHealthReduction": "Void Amulet, Health Reduction",
+
+  "yacl3.config.yo_relics:common_config.ncientWisdomSpellCooldown": "Ancient Wisdom, Spellcasting Cooldown",
 
     "yacl3.config.yo_relics:common_config.fireSpellCooldown": "Fire Spell, Cooldown",
     "yacl3.config.yo_relics:common_config.fireSpellXpCost": "Fire Spell, Experience Cost",

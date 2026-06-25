@@ -144,7 +144,7 @@ public class CommonConfig {
     @AutoGen(group = "relics", category = "common")
     @FloatSlider(min = -1, max = 1, step = 0.01f)
     @SerialEntry
-    public float sunAmuletNatureSpellDamageBonus = 0.15f;
+    public float sunAmuletSpellDamageBonus = 0.05f;
 
     @AutoGen(group = "relics", category = "common")
     @FloatSlider(min = 0, max = 10, step = 1f)
@@ -181,6 +181,11 @@ public class CommonConfig {
     @SerialEntry
     public int voidAmuletHealthReduction = -1;
 
+    @AutoGen(group = "relics", category = "common")
+    @FloatSlider(min = -1, max = 1, step = 1)
+    @SerialEntry
+    public float ancientWisdomSpellCooldown = -0.07f;
+
 
     @AutoGen(group = "spellbooks", category = "common")
     @IntSlider(min = 0, max = 30, step = 1)
@@ -190,7 +195,7 @@ public class CommonConfig {
     @AutoGen(group = "spellbooks", category = "common")
     @IntSlider(min = 0, max = 40, step = 1)
     @SerialEntry
-    public int fireSpellXpCost = 5;
+    public int fireSpellXpCost = 3;
 
     @AutoGen(group = "spellbooks", category = "common")
     @IntSlider(min = 0, max = 10, step = 1)
@@ -206,7 +211,7 @@ public class CommonConfig {
     @AutoGen(group = "spellbooks", category = "common")
     @IntSlider(min = 0, max = 40, step = 1)
     @SerialEntry
-    public int frostySpellXpCost = 6;
+    public int frostySpellXpCost = 4;
 
     @AutoGen(group = "spellbooks", category = "common")
     @IntSlider(min = 0, max = 10, step = 1)
@@ -222,7 +227,7 @@ public class CommonConfig {
     @AutoGen(group = "spellbooks", category = "common")
     @IntSlider(min = 0, max = 40, step = 1)
     @SerialEntry
-    public int natureSpellXpCost = 10;
+    public int natureSpellXpCost = 7;
 
     @AutoGen(group = "spellbooks", category = "common")
     @IntSlider(min = 0, max = 10, step = 1)

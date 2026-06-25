@@ -38,25 +38,25 @@ public abstract class BlockStateBaseMixin {
 
         if (!(collisionContext instanceof EntityCollisionContext entityCollisionContext)) return originalShape;
 
-        if (!(entityCollisionContext.getEntity() instanceof Player entity)) return originalShape;
+        if (!(entityCollisionContext.getEntity() instanceof Player player)) return originalShape;
 
         if (!fluidState.is(FluidTags.WATER)) return originalShape;
 
-        if (!hasWaterBoots(entity)) return originalShape;
+        if (!hasWaterBoots(player)) return originalShape;
 
-        if (entity.isCrouching()) return originalShape;
+        if (player.isCrouching() || player.isSprinting()) return originalShape;
 
         if (fluidState.isEmpty() || !blockGetter.getFluidState(blockPos.above()).isEmpty()) {
             return originalShape;
         }
 
-        double stepHeight = entity.getAttributeValue(Attributes.STEP_HEIGHT);
+        double stepHeight = player.getAttributeValue(Attributes.STEP_HEIGHT);
         VoxelShape fluidShape = Shapes.box(0.0, 0.0, 0.0, 1.0, fluidState.getHeight(blockGetter, blockPos), 1.0);
 
         if (collisionContext.isAbove(fluidShape.move(0, -stepHeight, 0), blockPos, false)) {
             return Shapes.or(fluidShape, originalShape);
         }
-
+        
         return originalShape;
     }
 

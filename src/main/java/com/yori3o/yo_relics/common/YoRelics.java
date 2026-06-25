@@ -24,10 +24,8 @@ public class YoRelics {
         ItemRegistry.register();
         LootInjector.register();
         CreativeTabRegistry.register();
-
         EffectRegistry.register();
         AttributeRegistry.register();
-
         SoundRegistry.register();
         
         if (PlatformUtil.isClient()) {

@@ -19,6 +19,15 @@ repositories {
         name 'Xander Maven'
         url 'https://maven.isxander.dev/releases'
     }
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = 'GeckoLib'
+                url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+            }
+        }
+        filter { includeGroupAndSubgroups('com.geckolib') }
+    }
 }
 
 dependencies {
@@ -31,6 +40,8 @@ dependencies {
 	implementation "com.terraformersmc:modmenu:${project.modmenu_version}"
     implementation "eu.pb4:trinkets:${trinkets_version}"
     implementation "dev.isxander:yet-another-config-lib:${project.yacl_version}"
+
+    implementation "com.geckolib:geckolib-fabric-${minecraft_version}:${geckolib_version}"
 	
 }
 

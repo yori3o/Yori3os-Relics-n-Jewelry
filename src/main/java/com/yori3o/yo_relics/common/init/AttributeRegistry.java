@@ -16,7 +16,7 @@ import net.minecraft.world.entity.ai.attributes.Attribute.Sentiment;
 public class AttributeRegistry {
 
     
-    public static final Holder<Attribute> FIRE_SPELL_DAMAGE =  register(
+    /*public static final Holder<Attribute> FIRE_SPELL_DAMAGE =  register(
             Identifier.fromNamespaceAndPath(YoRelics.MOD_ID, "fire_spell_damage"),
             new RangedAttribute("attribute.name.yo_relics.fire_spell_damage", 0.0D, 0.0D, 1024.0D).setSyncable(true)
     );
@@ -27,6 +27,10 @@ public class AttributeRegistry {
     public static final Holder<Attribute> NATURE_SPELL_DAMAGE =  register(
             Identifier.fromNamespaceAndPath(YoRelics.MOD_ID, "nature_spell_damage"),
             new RangedAttribute("attribute.name.yo_relics.nature_spell_damage", 0.0D, 0.0D, 1024.0D).setSyncable(true)
+    );*/
+    public static final Holder<Attribute> SPELL_DAMAGE =  register(
+            Identifier.fromNamespaceAndPath(YoRelics.MOD_ID, "spell_damage"),
+            new RangedAttribute("attribute.name.yo_relics.spell_damage", 0.0D, 0.0D, 1024.0D).setSyncable(true)
     );
     
     public static final Holder<Attribute> SPELL_COOLDOWN =  register(

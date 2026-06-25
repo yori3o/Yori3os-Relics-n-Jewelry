@@ -43,6 +43,8 @@ public class LootInjector {
             Identifier.fromNamespaceAndPath("minecraft", "chests/underwater_ruin_small");
     private static final Identifier SHIPWRECK_TREASURE =
             Identifier.fromNamespaceAndPath("minecraft", "chests/shipwreck_treasure");
+    private static final Identifier DESERT_PYRAMID =
+            Identifier.fromNamespaceAndPath("minecraft", "chests/desert_pyramid");
 
 
     // mod support
@@ -87,6 +89,10 @@ public class LootInjector {
             Identifier.fromNamespaceAndPath("incendium", "castle/barrel/ice");
     private static final Identifier CASTLE_FOOD_BARREL_INC =
             Identifier.fromNamespaceAndPath("incendium", "castle/barrel/food");
+
+            
+    private static final Identifier YO_TRASH_BOSS =
+            Identifier.fromNamespaceAndPath("yo_trash", "entities/boss");
 
 
     public static void register() {
@@ -158,7 +164,10 @@ public class LootInjector {
                         .add(LootItem.lootTableItem(ItemRegistry.FROSTY_SPELLBOOK)
                                 .setWeight(2)
                         )
-                        .add(EmptyLootItem.emptyItem().setWeight(4))
+                        .add(LootItem.lootTableItem(ItemRegistry.ANCIENT_WISDOM)
+                                .setWeight(1)
+                        )
+                        .add(EmptyLootItem.emptyItem().setWeight(5))
                         .build();
 
                 tableBuilder.pool(pool);
@@ -234,9 +243,37 @@ public class LootInjector {
                 LootPool pool = LootPool.lootPool()
                         .setRolls(ConstantValue.exactly(1.0F))
                         .add(LootItem.lootTableItem(ItemRegistry.FIRE_SPELLBOOK)
+                                .setWeight(2)
+                        )
+                        .add(LootItem.lootTableItem(ItemRegistry.ANCIENT_WISDOM)
                                 .setWeight(1)
                         )
-                        .add(EmptyLootItem.emptyItem().setWeight(2))
+                        .add(EmptyLootItem.emptyItem().setWeight(6))
+                        .build();
+
+                tableBuilder.pool(pool);
+            } else if (key.identifier().equals(YO_TRASH_BOSS)) {
+
+                LootPool pool = LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(ItemRegistry.FIRE_SPELLBOOK)
+                                .setWeight(1)
+                        )
+                        .add(LootItem.lootTableItem(ItemRegistry.NATURE_SPELLBOOK)
+                                .setWeight(1)
+                        )
+                        .add(EmptyLootItem.emptyItem().setWeight(1))
+                        .build();
+
+                tableBuilder.pool(pool);
+            } else if (key.identifier().equals(DESERT_PYRAMID)) {
+
+                LootPool pool = LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(ItemRegistry.ANCIENT_WISDOM)
+                                .setWeight(1)
+                        )
+                        .add(EmptyLootItem.emptyItem().setWeight(5))
                         .build();
 
                 tableBuilder.pool(pool);

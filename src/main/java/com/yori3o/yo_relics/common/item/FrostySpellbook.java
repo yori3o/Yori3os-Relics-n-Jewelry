@@ -24,7 +24,7 @@ public class FrostySpellbook extends SpellbookItem {
             CommonConfig.HANDLER.instance().frostySpellCooldown,
             CommonConfig.HANDLER.instance().frostySpellXpCost,
             "frosty",
-            AttributeRegistry.FROSTY_SPELL_DAMAGE
+            AttributeRegistry.SPELL_DAMAGE
         );
     }
 }

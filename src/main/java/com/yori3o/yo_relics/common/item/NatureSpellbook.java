@@ -24,7 +24,7 @@ public class NatureSpellbook extends SpellbookItem {
             CommonConfig.HANDLER.instance().natureSpellCooldown,
             CommonConfig.HANDLER.instance().natureSpellXpCost,
             "nature",
-            AttributeRegistry.NATURE_SPELL_DAMAGE
+            AttributeRegistry.SPELL_DAMAGE
         );
     }
 }

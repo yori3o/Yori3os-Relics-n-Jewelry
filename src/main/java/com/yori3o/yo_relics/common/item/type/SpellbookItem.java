@@ -2,6 +2,7 @@ package com.yori3o.yo_relics.common.item.type;
 
  
 import com.yori3o.yo_relics.common.init.AttributeRegistry;
+import com.yori3o.yo_relics.common.init.ItemRegistry;
 import com.yori3o.yo_relics.common.YoRelicsClient;
 import com.yori3o.yo_relics.common.client.CooldownHandler;
 import com.yori3o.yo_relics.common.client.WidgetsHandler;
@@ -114,8 +115,10 @@ public class SpellbookItem extends Item implements TrinketCallback {
     public boolean spellCast(Level world, Player player, ItemStack stack) {
         long lastUse = CooldownHandler.spellLastUse;
         if (world.getGameTime() - lastUse >= CooldownHandler.spellLastCooldown) {
+            
+            boolean notNeededXp = player.isCreative() || ancientWisdomEquipped(player);
 
-            if ((XpUtil.getTotalXp(player.experienceLevel, player.experienceProgress) >= xpCost) || player.isCreative()) {
+            if (notNeededXp || (XpUtil.getTotalXp(player.experienceLevel, player.experienceProgress) >= xpCost) ) {
                 WidgetsHandler.setActiveSpellWidget(true);
                 CooldownHandler.spellLastUse = world.getGameTime();
                 CooldownHandler.spellLastCooldown = (int)(player.getAttributeValue(AttributeRegistry.SPELL_COOLDOWN) * 20);
@@ -131,6 +134,14 @@ public class SpellbookItem extends Item implements TrinketCallback {
             }
         }
 
+        return false;
+    }
+
+    public static boolean ancientWisdomEquipped(Player player) {
+        TrinketAttachment component = TrinketsApi.getAttachment(player);
+        if (component != null) {
+            return component.isEquipped(ItemRegistry.ANCIENT_WISDOM);
+        }
         return false;
     }
 

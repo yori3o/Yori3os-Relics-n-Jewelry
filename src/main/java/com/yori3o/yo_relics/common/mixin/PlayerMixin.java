@@ -64,9 +64,10 @@ public abstract class PlayerMixin implements PlayerCustomData {
     @ModifyReturnValue(method = "createAttributes", at = @At("RETURN"))
     private static AttributeSupplier.Builder yo_relics_addSpellAttr(AttributeSupplier.Builder builder) {
         return builder
-            .add(AttributeRegistry.FIRE_SPELL_DAMAGE)
+            /* .add(AttributeRegistry.FIRE_SPELL_DAMAGE)
             .add(AttributeRegistry.FROSTY_SPELL_DAMAGE)
-            .add(AttributeRegistry.NATURE_SPELL_DAMAGE)
+            .add(AttributeRegistry.NATURE_SPELL_DAMAGE)*/
+            .add(AttributeRegistry.SPELL_DAMAGE)
             .add(AttributeRegistry.SPELL_COOLDOWN);
     }
 
@@ -78,7 +79,7 @@ public abstract class PlayerMixin implements PlayerCustomData {
     )
     private void readMyData(ValueInput input, CallbackInfo ci) {
         this.isCrimsonCovenantRingWasReceived = input.getBooleanOr("CrimsonCovenantRingWasReceived", false);
-        this.voidAmuletLastUse = input.getLong("VoidAmuletLastUse").get();  
+        this.voidAmuletLastUse = input.getLongOr("VoidAmuletLastUse", -9999);  
     }
 
     @Inject(
