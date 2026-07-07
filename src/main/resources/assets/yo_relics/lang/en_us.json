@@ -1,0 +1,182 @@
+{
+    "item.yo_relics.netherite_ring": "Netherite Ring",
+    "item.yo_relics.diamond_ring": "Diamond Ring",
+    "item.yo_relics.emerald_ring": "Emerald Ring",
+    "item.yo_relics.amethyst_ring": "Amethyst Ring",
+    "item.yo_relics.quartz_ring": "Quartz Ring",
+    
+    "item.yo_relics.golden_aglet": "Golden Aglet",
+    "item.yo_relics.amethyst_aglet": "Amethyst Aglet",
+
+
+    "item.yo_relics.sun_amulet": "Sun Amulet",
+    "item.yo_relics.sun_amulet.desc": "Grants regeneration in the sun while you stand still.",
+
+    "item.yo_relics.void_amulet": "Void amulet",
+    "item.yo_relics.void_amulet.desc": "Saves you from falling into the void of the End with a cooldown of %s minutes.",
+    "item.yo_relics.void_amulet.desc_2": "Each use consumes %s health permanently.",
+    
+    "item.yo_relics.witch_vial": "Witch bottle",
+    "item.yo_relics.witch_vial.desc": "Grants immunity to poison and adds it to your attacks.",
+
+    "item.yo_relics.fallen_archer_quiver": "Fallen Archer's Quiver",
+    "item.yo_relics.fallen_archer_quiver.desc": "Gives a %s chance that the arrow is not used when firing a bow.",
+    "item.yo_relics.fallen_archer_quiver.desc_pa_suggest": "For additional functionality, it is recommended to install the §lPufferfish's Attributes §rmod.",
+
+    "item.yo_relics.water_walking_boots": "Water walking boots",
+    "item.yo_relics.water_walking_boots.desc": "Allows you to walk on water, but not to run.",
+    "item.yo_relics.water_walking_boots.desc_2": "Press %s to dive underwater.",
+  
+  "item.yo_relics.ancient_wisdom": "Ancient Wisdom",
+  "item.yo_relics.ancient_wisdom.desc": "Casting spells no longer costs experience.",
+
+
+    "item.yo_relics.fire_spellbook": "Fire Spellbook",
+    "item.yo_relics.fire_spellbook.desc": "Allows you to set fire to nearby creatures by pressing %s.",
+
+    "item.yo_relics.frosty_spellbook": "Frosty Spellbook",
+    "item.yo_relics.frosty_spellbook.desc": "Allows you to freeze creatures around you by pressing %s.",
+
+    "item.yo_relics.nature_spellbook": "Nature Spellbook",
+    "item.yo_relics.nature_spellbook.desc": "Allows you to poison creatures in the direction you look at the %s key.",
+
+    
+    "item.yo_relics.hunter_belt": "Hunter's belt",
+    "item.yo_relics.hunter_belt.desc": "Has a %s chance to increase loot from mobs, similar to the Looting I enchantment.",
+    
+    "item.yo_relics.reinforced_hunter_belt": "Reinforced Hunter's Belt",
+    "item.yo_relics.reinforced_hunter_belt.desc": "Has a %s chance to increase loot from mobs, similar to the Looting II enchantment.",
+
+
+    "item.yo_relics.netherite_shield": "Netherite Shield",
+    "item.yo_relics.netherite_shield.desc": "Grants immunity to knockback and fire damage.",
+
+    "item.yo_relics.frosty_shield": "Frosty Shield",
+    "item.yo_relics.frosty_shield.desc": "Grants immunity to freezing and adds it to your attacks.",
+
+    "item.yo_relics.distorted_shield": "Distorted Shield",
+    "item.yo_relics.distorted_shield.desc": "Allows you to dash in the direction of movement by pressing the %s key with a cooldown of %s seconds.",
+
+    "item.yo_relics.celestial_aegis": "Celestial Aegis",
+    "item.yo_relics.celestial_aegis.desc": "Allows you to dash in the direction of movement by pressing the %s key with a cooldown of %s seconds.",
+    "item.yo_relics.celestial_aegis.desc_2": "Grants immunity to knockback, fire and freeze damage.",
+    "item.yo_relics.celestial_aegis.desc_3": "Your attacks inflict a Freezing effect on enemies.",
+
+    "item.yo_relics.crimson_covenant_ring": "Crimson Covenant",
+    "item.yo_relics.crimson_covenant_ring.desc_lore": "No one remembers its previous bearer, much less who created it.",
+    "item.yo_relics.crimson_covenant_ring.desc_lore_2": "Will you be able to carry this burden throughout your entire journey?",
+    "item.yo_relics.crimson_covenant_ring.desc_press_shift": "Press §oShift §rfor details.",
+    "item.yo_relics.crimson_covenant_ring.desc_1": "Enables Rage mechanic.",
+    "item.yo_relics.crimson_covenant_ring.desc_2": "Provides unique bonuses to other accessories.",
+    "item.yo_relics.crimson_covenant_ring.desc_3": "All damage you take is increased by %s.",
+    "item.yo_relics.crimson_covenant_ring.desc_4": "Each time you die, you lose %s health permanently.",
+    "item.yo_relics.crimson_covenant_ring.desc_5": "Once you put this ring on, you will never be able to take it off.",
+
+
+    "item.yo_relics.mage_hat": "Magician's Hat",
+
+
+    
+    "effect.yo_relics.freezing": "Freezing",
+
+    "key.yo_relics.dash": "Dash",
+    "key.yo_relics.use_rage": "Activate Rage",
+    "key.yo_relics.spell": "Cast spell",
+    "key.category.yo_relics.abilities": "Yori3o's Relics 'n Jewelry",
+
+    "death.attack.yo_relics_spell": "%1$s was killed by a spell",
+    "death.attack.yo_relics_spell.player": "%1$s was killed by player %2$s's spell",
+
+    "attribute.name.yo_relics.fire_spell_damage": "Fire Spell Damage",
+    "attribute.name.yo_relics.frosty_spell_damage": "Frosty Spell Damage",
+    "attribute.name.yo_relics.nature_spell_damage": "Nature Spell Damage",
+    "attribute.name.yo_relics.spell_damage": "Spell Damage",
+    "attribute.name.yo_relics.spell_cooldown": "Spell casting cooldown",
+    
+    "tooltip.yo_relics.when_in_hand_or_slot": "When worn or in hand:",
+    "tooltip.yo_relics.spell_damage": "Damage: %s",
+    "tooltip.yo_relics.spell_xp_cost": "Cost: %s xp points",
+    "tooltip.yo_relics.spell_cooldown": "Cooldown: %s seconds",
+
+
+    
+
+    "yacl3.config.yo_relics:common_config.category.common": "Common",
+    "yacl3.config.yo_relics:client_config.category.client": "Client",
+    
+    "yacl3.config.yo_relics:common_config.category.common.group.jewelry": "Jewelry",
+    "yacl3.config.yo_relics:common_config.category.common.group.shields": "Shields",
+    "yacl3.config.yo_relics:common_config.category.common.group.relics": "Relics",
+    "yacl3.config.yo_relics:common_config.category.common.group.spellbooks": "Spellbooks",
+    "yacl3.config.yo_relics:common_config.category.common.group.crimson_covenant_ring": "Crimson Covenant",
+
+
+    "yacl3.config.yo_relics:common_config.amethystRingOxygenBonus": "Amethyst Ring, Oxygen",
+    "yacl3.config.yo_relics:common_config.diamondRingDamageBonus": "Diamond Ring, Damage",
+    "yacl3.config.yo_relics:common_config.emeraldRingHealthBonus": "Emerald Ring, Max Health",
+    "yacl3.config.yo_relics:common_config.netheriteRingArmorBonus": "Netherite Ring, Armor",
+    "yacl3.config.yo_relics:common_config.quartzRingBlockBreakSpeedBonus": "Quartz Ring, Mining Speed",
+    "yacl3.config.yo_relics:common_config.goldenAgletSpeedBonus": "Golden Aglet, Speed",
+    "yacl3.config.yo_relics:common_config.amethystAgletSafeFallDistanceBonus": "Amethyst Aglet, Safe Fall Distance",
+
+    "yacl3.config.yo_relics:common_config.distortedShieldArmorBonus": "Distorted Shield, Armor",
+    "yacl3.config.yo_relics:common_config.frostyShieldArmorBonus": "Frosty Shield, Armor",
+    "yacl3.config.yo_relics:common_config.frostyShieldKnockbackResistanceBonus": "Frosty Shield, Knockback Resistance",
+    "yacl3.config.yo_relics:common_config.frostyShieldSpeedBonus": "Frosty Shield, Speed",
+    "yacl3.config.yo_relics:common_config.netheriteShieldArmorBonus": "Netherite Shield, Armor",
+    "yacl3.config.yo_relics:common_config.netheriteShieldKnockbackResistanceBonus": "Netherite Shield, Knockback Resistance",
+
+    "yacl3.config.yo_relics:common_config.celestialAegisKnockbackResistanceBonus": "Celestial Aegis, Knockback Resistance",
+    "yacl3.config.yo_relics:common_config.celestialAegisArmorBonus": "Celestial Aegis, Armor",
+    "yacl3.config.yo_relics:common_config.celestialAegisHealthBonus": "Celestial Aegis, Health",
+
+    "yacl3.config.yo_relics:common_config.fallenArcherQuiverDamageBonus": "Fallen Archer's Quiver, Damage",
+    "yacl3.config.yo_relics:common_config.fallenArcherQuiverStealthBonus": "Fallen Archer's Quiver, Stealth",
+    "yacl3.config.yo_relics:common_config.fallenArcherQuiverSaveArrowChance": "Fallen Archer's Quiver, Chance to Save Arrow",
+
+    "yacl3.config.yo_relics:common_config.sunAmuletSpellDamageBonus": "Sun Amulet, Spell Damage",
+    "yacl3.config.yo_relics:common_config.hunterBeltArmorBonus": "Hunter Belt, Armor",
+    "yacl3.config.yo_relics:common_config.hunterBeltLootingChanceBonus": "Hunter Belt, Increased Loot Chance",
+    "yacl3.config.yo_relics:common_config.reinforcedHunterBeltArmorBonus": "Reinforced Hunter Belt, Armor",
+    "yacl3.config.yo_relics:common_config.reinforcedHunterBeltLootingChanceBonus": "Reinforced Hunter Belt, Increased Loot Chance",
+    "yacl3.config.yo_relics:common_config.reinforcedHunterBeltAmuletSlotBonus": "Reinforced Hunter Belt, Amulet Slots",
+
+    "yacl3.config.yo_relics:common_config.dashDistortedShieldCooldown": "Distorted Shield, Dash Cooldown",
+    "yacl3.config.yo_relics:common_config.dashCelestialAegisCooldown": "Celestial Aegis, Dash Cooldown",
+
+    "yacl3.config.yo_relics:common_config.voidAmuletCooldown": "Void Amulet, Cooldown",
+    "yacl3.config.yo_relics:common_config.voidAmuletHealthReduction": "Void Amulet, Health Reduction",
+
+  "yacl3.config.yo_relics:common_config.ncientWisdomSpellCooldown": "Ancient Wisdom, Spellcasting Cooldown",
+
+    "yacl3.config.yo_relics:common_config.fireSpellCooldown": "Fire Spell, Cooldown",
+    "yacl3.config.yo_relics:common_config.fireSpellXpCost": "Fire Spell, Experience Cost",
+    "yacl3.config.yo_relics:common_config.fireSpellDamage": "Fire Spell, Damage",
+
+    "yacl3.config.yo_relics:common_config.frostySpellCooldown": "Frosty Spell, Cooldown",
+    "yacl3.config.yo_relics:common_config.frostySpellXpCost": "Frosty Spell, Experience Cost",
+    "yacl3.config.yo_relics:common_config.frostySpellDamage": "Frosty Spell, Damage",
+
+    "yacl3.config.yo_relics:common_config.natureSpellCooldown": "Nature Spell, Cooldown",
+    "yacl3.config.yo_relics:common_config.natureSpellXpCost": "Nature Spell, Experience Cost",
+    "yacl3.config.yo_relics:common_config.natureSpellDamage": "Nature Spell, Damage",
+
+    "yacl3.config.yo_relics:common_config.crimsonCovenantRingDamageMultiplier": "Crimson Covenant, Damage Multiplier",
+    "yacl3.config.yo_relics:common_config.crimsonCovenantRingHealthReduction": "Crimson Covenant, Health Reduction",
+
+
+    "yacl3.config.yo_relics:client_config.category.client.group.gui": "GUI",
+
+    "yacl3.config.yo_relics:client_config.cooldownBarsEnabled": "Cooldown Bars",
+    "yacl3.config.yo_relics:client_config.timeLeftOnCooldownBars": "Remaining Time Above Them",
+
+    
+    "message.yo_relics.not_enough_experience": "Not enough experience!",
+
+    "trinkets.slot.other.amulet": "Amulet",
+    "trinkets.slot.other.spellbook": "Spellbook",
+    "item_group.yo_relics": "Yori3o's Relics 'n Jewelry",
+
+    "modmenu.descriptionTranslation.yo_relics": "Adds various accessories, relics, spell books, etc.",
+    "fml.menu.mods.info.description.yo_relics": "Adds various accessories, relics, spell books, etc."
+}

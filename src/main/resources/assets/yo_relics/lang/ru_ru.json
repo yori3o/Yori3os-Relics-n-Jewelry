@@ -1,0 +1,182 @@
+{
+  "item.yo_relics.netherite_ring": "Кольцо с незеритом",
+  "item.yo_relics.diamond_ring": "Кольцо с алмазом",
+  "item.yo_relics.emerald_ring": "Кольцо с изумрудом",
+  "item.yo_relics.amethyst_ring": "Кольцо с аметистом",
+  "item.yo_relics.quartz_ring": "Кольцо с кварцем",
+  
+  "item.yo_relics.golden_aglet": "Золотой эглет",
+  "item.yo_relics.amethyst_aglet": "Аметистовый эглет",
+
+
+  "item.yo_relics.sun_amulet": "Амулет солнца",
+  "item.yo_relics.sun_amulet.desc": "Даёт регенерацию на солнце, пока вы стоите на месте.",
+
+  "item.yo_relics.void_amulet": "Пустотный оберег",
+  "item.yo_relics.void_amulet.desc": "Спасает от падения в бездну Энда с перезарядкой в %s мин.",
+  "item.yo_relics.void_amulet.desc_2": "За каждое использование тратит %s ед. здоровья навсегда.",
+  
+  "item.yo_relics.witch_vial": "Флакон ведьмы",
+  "item.yo_relics.witch_vial.desc": "Даёт иммунитет к отравлению и добавляет его к вашим атакам.",
+
+  "item.yo_relics.fallen_archer_quiver": "Колчан павшего лучника",
+  "item.yo_relics.fallen_archer_quiver.desc": "С %s стрела не используется при выстреле из лука.",
+  "item.yo_relics.fallen_archer_quiver.desc_pa_suggest": "Для дополнительного функционала рекомендуется установить мод §lPufferfish's Attributes§r.",
+
+  "item.yo_relics.water_walking_boots": "Ботинки хождения по воде",
+  "item.yo_relics.water_walking_boots.desc": "Позволяет ходить по воде, но не бегать.",
+  "item.yo_relics.water_walking_boots.desc_2": "Нажмите %s, чтобы опуститься под воду.",
+  
+  "item.yo_relics.ancient_wisdom": "Древняя мудрость",
+  "item.yo_relics.ancient_wisdom.desc": "Чтение заклинаний больше не тратит опыт.",
+
+
+  "item.yo_relics.fire_spellbook": "Огненная книга заклинаний",
+  "item.yo_relics.fire_spellbook.desc": "Позволяет поджечь существ вокруг на %s.",
+
+  "item.yo_relics.frosty_spellbook": "Ледяная книга заклинаний",
+  "item.yo_relics.frosty_spellbook.desc": "Позволяет заморозить существ вокруг на %s.",
+
+  "item.yo_relics.nature_spellbook": "Книга заклинаний природы",
+  "item.yo_relics.nature_spellbook.desc": "Позволяет отравить существ по направлению взгляда на %s.",
+
+  
+  "item.yo_relics.hunter_belt": "Пояс охотника",
+  "item.yo_relics.hunter_belt.desc": "С шансом %s увеличивает добычу с мобов, как зачарование Добыча I.",
+  
+  "item.yo_relics.reinforced_hunter_belt": "Усиленный пояс охотника",
+  "item.yo_relics.reinforced_hunter_belt.desc": "С шансом %s увеличивает добычу с мобов, как зачарование Добыча II.",
+
+
+  "item.yo_relics.netherite_shield": "Незеритовый щит",
+  "item.yo_relics.netherite_shield.desc": "Даёт иммунитет к отбрасыванию и урону от огня.",
+
+  "item.yo_relics.frosty_shield": "Морозный щит",
+  "item.yo_relics.frosty_shield.desc": "Даёт иммунитет к замерзанию и добавляет его к вашим атакам.",
+
+  "item.yo_relics.distorted_shield": "Искажённый щит",
+  "item.yo_relics.distorted_shield.desc": "Позволяет сделать рывок в сторону движения на %s с перезарядкой в %s сек.",
+
+  "item.yo_relics.celestial_aegis": "Божественная эгида",
+  "item.yo_relics.celestial_aegis.desc": "Позволяет сделать рывок в сторону движения на %s с перезарядкой в %s сек.",
+  "item.yo_relics.celestial_aegis.desc_2": "Даёт иммунитет к отбрасыванию, урону от огня и заморозки.",
+  "item.yo_relics.celestial_aegis.desc_3": "Ваши атаки наносят врагам эффект заморозки.",
+
+  "item.yo_relics.crimson_covenant_ring": "Алый завет",
+  "item.yo_relics.crimson_covenant_ring.desc_lore": "Никто не помнит его прошлого носителя, и тем более того, кем оно было создано.",
+  "item.yo_relics.crimson_covenant_ring.desc_lore_2": "Сможете ли вы пронести это бремя через весь свой путь?",
+  "item.yo_relics.crimson_covenant_ring.desc_press_shift": "Нажмите §oShift §rдля подробной информации.",
+  "item.yo_relics.crimson_covenant_ring.desc_1": "Включает механику ярости.",
+  "item.yo_relics.crimson_covenant_ring.desc_2": "Даёт уникальные бонусы другим аксессуарам.",
+  "item.yo_relics.crimson_covenant_ring.desc_3": "Весь получаемый вами урон увеличен на %s.",
+  "item.yo_relics.crimson_covenant_ring.desc_4": "При каждой смерти вы теряете %s ед. здоровья навсегда.",
+  "item.yo_relics.crimson_covenant_ring.desc_5": "Надев это кольцо однажды, вы больше не сможете снять его.",
+
+  
+  "item.yo_relics.mage_hat": "Шляпа мага",
+
+
+
+  "effect.yo_relics.freezing": "Заморозка",
+
+  "key.yo_relics.dash": "Рывок",
+  "key.yo_relics.use_rage": "Активировать ярость",
+  "key.yo_relics.spell": "Произнести заклинание",
+  "key.category.yo_relics.abilities": "Yori3o's Relics 'n Jewelry",
+
+  "death.attack.yo_relics_spell": "%1$s был убит заклинанием",
+  "death.attack.yo_relics_spell.player": "%1$s был убит заклинанием игрока %2$s",
+
+  "attribute.name.yo_relics.fire_spell_damage": "Урон от заклинаний огня",
+  "attribute.name.yo_relics.frosty_spell_damage": "Урон от заклинаний холода",
+  "attribute.name.yo_relics.nature_spell_damage": "Урон от заклинаний природы",
+  "attribute.name.yo_relics.spell_damage": "Урон от заклинаний",
+  "attribute.name.yo_relics.spell_cooldown": "Перезарядка чтения заклинаний",
+  
+  "tooltip.yo_relics.when_in_hand_or_slot": "Когда надето или в руке:",
+  "tooltip.yo_relics.spell_damage": "Урон: %s",
+  "tooltip.yo_relics.spell_xp_cost": "Стоимость: %s ед. опыта",
+  "tooltip.yo_relics.spell_cooldown": "Перезарядка: %s секунд",
+
+
+
+
+  "yacl3.config.yo_relics:common_config.category.common": "Common",
+  "yacl3.config.yo_relics:client_config.category.client": "Client",
+  
+  "yacl3.config.yo_relics:common_config.category.common.group.jewelry": "Кольца, эглет",
+  "yacl3.config.yo_relics:common_config.category.common.group.shields": "Щиты",
+  "yacl3.config.yo_relics:common_config.category.common.group.relics": "Реликвии",
+  "yacl3.config.yo_relics:common_config.category.common.group.spellbooks": "Книги заклинаний",
+  "yacl3.config.yo_relics:common_config.category.common.group.crimson_covenant_ring": "Алый Завет",
+
+
+  "yacl3.config.yo_relics:common_config.amethystRingOxygenBonus": "Кольцо с аметистом, кислород",
+  "yacl3.config.yo_relics:common_config.diamondRingDamageBonus": "Кольцо с алмазом, урон",
+  "yacl3.config.yo_relics:common_config.emeraldRingHealthBonus": "Кольцо с изумрудом, здоровье",
+  "yacl3.config.yo_relics:common_config.netheriteRingArmorBonus": "Кольцо с незеритом, броня",
+  "yacl3.config.yo_relics:common_config.quartzRingBlockBreakSpeedBonus": "Кольцо с кварцем, скорость добычи",
+  "yacl3.config.yo_relics:common_config.goldenAgletSpeedBonus": "Золотой эглет, скорость",
+  "yacl3.config.yo_relics:common_config.amethystAgletSafeFallDistanceBonus": "Аметистовый эглет, безопасная высота падения",
+
+  "yacl3.config.yo_relics:common_config.distortedShieldArmorBonus": "Искажённый щит, броня",
+  "yacl3.config.yo_relics:common_config.frostyShieldArmorBonus": "Морозный щит, броня",
+  "yacl3.config.yo_relics:common_config.frostyShieldKnockbackResistanceBonus": "Морозный щит, сопротивление отбрасыванию",
+  "yacl3.config.yo_relics:common_config.frostyShieldSpeedBonus": "Морозный щит, скорость",
+  "yacl3.config.yo_relics:common_config.netheriteShieldArmorBonus": "Незеритовый щит, броня",
+  "yacl3.config.yo_relics:common_config.netheriteShieldKnockbackResistanceBonus": "Незеритовый щит, сопротивление отбрасыванию",
+
+  "yacl3.config.yo_relics:common_config.celestialAegisKnockbackResistanceBonus": "Божественная эгида, сопротивление отбрасыванию",
+  "yacl3.config.yo_relics:common_config.celestialAegisArmorBonus": "Божественная эгида, броня",
+  "yacl3.config.yo_relics:common_config.celestialAegisHealthBonus": "Божественная эгида, здоровье",
+
+  "yacl3.config.yo_relics:common_config.fallenArcherQuiverDamageBonus": "Колчан павшего лучника, урон",
+  "yacl3.config.yo_relics:common_config.fallenArcherQuiverStealthBonus": "Колчан павшего лучника, скрытность",
+  "yacl3.config.yo_relics:common_config.fallenArcherQuiverSaveArrowChance": "Колчан павшего лучника, шанс сохранить стрелу",
+
+  "yacl3.config.yo_relics:common_config.sunAmuletSpellDamageBonus": "Амулет солнца, урон от заклинаний",
+  "yacl3.config.yo_relics:common_config.hunterBeltArmorBonus": "Пояс охотника, броня",
+  "yacl3.config.yo_relics:common_config.hunterBeltLootingChanceBonus": "Пояс охотника, шанс повышенной добычи",
+  "yacl3.config.yo_relics:common_config.reinforcedHunterBeltArmorBonus": "Усиленный пояс охотника, броня",
+  "yacl3.config.yo_relics:common_config.reinforcedHunterBeltLootingChanceBonus": "Усиленный пояс охотника, шанс повышенной добычи",
+  "yacl3.config.yo_relics:common_config.reinforcedHunterBeltAmuletSlotBonus": "Усиленный пояс охотника, слоты амулетов",
+
+  "yacl3.config.yo_relics:common_config.dashDistortedShieldCooldown": "Искажённый щит, перезарядка рывка",
+  "yacl3.config.yo_relics:common_config.dashCelestialAegisCooldown": "Божественная эгида, перезарядка рывка",
+
+  "yacl3.config.yo_relics:common_config.voidAmuletCooldown": "Пустотный оберег, перезарядка",
+  "yacl3.config.yo_relics:common_config.voidAmuletHealthReduction": "Пустотный оберег, изменение здоровья",
+
+  "yacl3.config.yo_relics:common_config.ncientWisdomSpellCooldown": "Древняя мудрость, перезарядка чтения заклинаний",
+
+  "yacl3.config.yo_relics:common_config.fireSpellCooldown": "Огненное заклинание, перезарядка",
+  "yacl3.config.yo_relics:common_config.fireSpellXpCost": "Огненное заклинание, стоимость опыта",
+  "yacl3.config.yo_relics:common_config.fireSpellDamage": "Огненное заклинание, урон",
+
+  "yacl3.config.yo_relics:common_config.frostySpellCooldown": "Ледяное заклинание, перезарядка",
+  "yacl3.config.yo_relics:common_config.frostySpellXpCost": "Ледяное заклинание, стоимость опыта",
+  "yacl3.config.yo_relics:common_config.frostySpellDamage": "Ледяное заклинание, урон",
+
+  "yacl3.config.yo_relics:common_config.natureSpellCooldown": "Природное заклинание, перезарядка",
+  "yacl3.config.yo_relics:common_config.natureSpellXpCost": "Природное заклинание, стоимость опыта",
+  "yacl3.config.yo_relics:common_config.natureSpellDamage": "Природное заклинание, урон",
+
+  "yacl3.config.yo_relics:common_config.crimsonCovenantRingDamageMultiplier": "Алый Завет, множитель урона",
+  "yacl3.config.yo_relics:common_config.crimsonCovenantRingHealthReduction": "Алый Завет, уменьшение здоровья",
+
+
+  "yacl3.config.yo_relics:client_config.category.client.group.gui": "Интерфейс",
+
+  "yacl3.config.yo_relics:client_config.cooldownBarsEnabled": "Полосы перезарядки",
+  "yacl3.config.yo_relics:client_config.timeLeftOnCooldownBars": "Оставшееся время над полосами",
+
+  
+  "message.yo_relics.not_enough_experience": "Недостаточно опыта!",
+
+  "trinkets.slot.other.amulet": "амулет",
+  "trinkets.slot.other.spellbook": "книга заклинаний",
+  "item_group.yo_relics": "Yori3o's Relics 'n Jewelry",
+
+  "modmenu.descriptionTranslation.yo_relics": "Добавляет различные аксессуары, реликвии, книги заклинаний и т. д.",
+  "fml.menu.mods.info.description.yo_relics": "Добавляет различные аксессуары, реликвии, книги заклинаний и т. д."
+}

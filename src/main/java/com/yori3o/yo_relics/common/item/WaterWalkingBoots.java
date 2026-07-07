@@ -1,0 +1,60 @@
+package com.yori3o.yo_relics.common.item;
+
+
+import net.minecraft.client.Minecraft;
+import net.minecraft.core.Holder;
+import net.minecraft.network.chat.Component;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.component.TooltipDisplay;
+import net.minecraft.world.item.Item;
+
+import eu.pb4.trinkets.api.callback.TrinketCallback;
+import eu.pb4.trinkets.api.TrinketsApi;
+import eu.pb4.trinkets.api.TrinketAttachment;
+import eu.pb4.trinkets.api.TrinketSlotAccess;
+
+import java.util.function.Consumer;
+
+
+
+public class WaterWalkingBoots extends Item implements TrinketCallback {
+
+    public WaterWalkingBoots(Item.Properties settings) {
+        super(settings);
+    }
+    
+    @Override
+    public boolean canEquip(ItemStack stack, TrinketSlotAccess slot, LivingEntity entity) {
+        TrinketAttachment component = TrinketsApi.getAttachment(entity);
+        if (component == null) return true;
+
+        for (TrinketSlotAccess a : component.equipped(stack.getItem(), false)) {
+            if (!a.equals(slot)) {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    @Override
+    public boolean canEquipFromUse(ItemStack stack, LivingEntity entity) {
+        return true;
+    }
+
+    @Override
+    public void appendHoverText(ItemStack stack, net.minecraft.world.item.Item.TooltipContext context, TooltipDisplay tooltipDisplay, Consumer<Component> consumer, TooltipFlag tooltipFlag) {
+        consumer.accept(Component.translatable("item.yo_relics.water_walking_boots.desc").withColor(0xAAAAAA));
+        consumer.accept(Component.translatable("item.yo_relics.water_walking_boots.desc_2", Minecraft.getInstance().options.keyShift.getTranslatedKeyMessage()).withColor(0xAAAAAA));
+    }
+
+    @Override
+    public Holder<SoundEvent> getEquipSound(ItemStack stack, TrinketSlotAccess slot, LivingEntity entity) {
+        return SoundEvents.ARMOR_EQUIP_LEATHER;
+	}
+
+}

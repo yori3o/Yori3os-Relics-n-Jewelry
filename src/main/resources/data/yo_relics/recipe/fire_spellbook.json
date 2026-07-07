@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "minecraft:enchanted_book",
+    "B": "minecraft:lapis_lazuli",
+    "C": "minecraft:experience_bottle",
+    "D": "minecraft:glowstone_dust",
+    "E": "minecraft:blaze_powder",
+    "F": "minecraft:magma_cream",
+    "G": "minecraft:ghast_tear"
+  },
+  "pattern": [
+    "DCE",
+    "BAB",
+    "FCG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "yo_relics:fire_spellbook"
+  }
+}
