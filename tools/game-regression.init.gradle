@@ -1,0 +1,38 @@
+// Opt-in real-game regressions. This source set is never packaged in the release mod.
+allprojects { p ->
+    if (p.name == '26.3-fabric') {
+        p.afterEvaluate {
+            def suite = p.sourceSets.create('relicRegression')
+            suite.java.srcDir(p.rootProject.file('tools/game-regression'))
+            suite.resources.srcDir(p.rootProject.file('tools/game-regression-resources'))
+            suite.compileClasspath += p.sourceSets.main.output + p.sourceSets.main.compileClasspath
+            suite.runtimeClasspath += suite.compileClasspath
+            p.extensions.getByName('loom').mods.create('yo_relics_regression') { sourceSet(suite) }
+            p.tasks.named('runServer') {
+                dependsOn(p.tasks.named('relicRegressionClasses'))
+                classpath(suite.output)
+                workingDir(p.rootProject.file('run/game-regression'))
+                systemProperty('fabric-api.gametest', 'true')
+                systemProperty('fabric-api.gametest.report-file', p.rootProject.file('build/game-regression.xml').absolutePath)
+                doFirst {
+                    p.rootProject.file('run/game-regression').mkdirs()
+                    p.rootProject.file('build/game-regression.xml').delete()
+                }
+                doLast {
+                    def report = p.rootProject.file('build/game-regression.xml')
+                    if (!report.isFile()) throw new GradleException('Missing game regression report')
+                    def xml = javax.xml.parsers.DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(report)
+                    def cases = xml.getElementsByTagName('testcase')
+                    int ownTests = 0
+                    for (int i = 0; i < cases.length; i++) {
+                        if (cases.item(i).getAttribute('name').startsWith('yo_relics_regression:')) ownTests++
+                    }
+                    if (ownTests != 45 || xml.getElementsByTagName('failure').length != 0 || xml.getElementsByTagName('error').length != 0) {
+                        throw new GradleException("Game regressions failed or incomplete: ${ownTests}/45")
+                    }
+                    logger.lifecycle('Verified all 45 relic game regression tests')
+                }
+            }
+        }
+    }
+}

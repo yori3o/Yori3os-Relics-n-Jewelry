@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "minecraft:enchanted_book",
+    "B": "minecraft:lapis_lazuli",
+    "C": "minecraft:experience_bottle",
+    "D": "minecraft:glow_ink_sac",
+    "E": "minecraft:snowball",
+    "F": "minecraft:ice",
+    "G": "minecraft:blue_ice"
+  },
+  "pattern": [
+    "DCE",
+    "BAB",
+    "FCG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "yo_relics:frosty_spellbook"
+  }
+}

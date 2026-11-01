@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "minecraft:gold_ingot",
+    "B": "minecraft:gold_nugget"
+  },
+  "pattern": [
+    "AAB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "yo_relics:golden_aglet"
+  }
+}

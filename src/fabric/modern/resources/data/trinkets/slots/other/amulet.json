@@ -1,0 +1,5 @@
+{
+  "icon": "yo_relics:container/slots/amulet",
+  "order": -256,
+  "validator_predicates": ["trinkets:tag"]
+}

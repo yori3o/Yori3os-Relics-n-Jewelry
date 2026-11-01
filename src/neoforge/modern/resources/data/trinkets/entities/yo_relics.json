@@ -1,0 +1,14 @@
+{
+  "entities": [
+    "player"
+  ],
+  "slots": [
+    "offhand/ring",
+    "hand/ring",
+    "feet/aglet",
+    "feet/shoes",
+    "legs/belt",
+    "other/amulet",
+    "other/spellbook"
+  ]
+}

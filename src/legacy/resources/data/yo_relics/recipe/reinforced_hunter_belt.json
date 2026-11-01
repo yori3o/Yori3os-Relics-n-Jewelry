@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "minecraft:nether_star"
+  },
+  "base": {
+    "item": "yo_relics:hunter_belt"
+  },
+  "result": {
+    "count": 1,
+    "id": "yo_relics:reinforced_hunter_belt"
+  },
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  }
+}

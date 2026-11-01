@@ -1,0 +1,20 @@
+{
+    "required": true,
+    ${refmap}
+    "package": "com.yori3o.yo_relics.common.mixin",
+    "compatibilityLevel": "${java}",
+    "mixins": [
+        "EnchantedCountIncreaseFunctionMixin",
+        "ProjectileWeaponItemMixin",
+        "PlayerMixin",
+        "BlockStateBaseMixin",
+        "SpellBlockLightMixin"
+    ],
+    "client": [${client_mixins}],
+    "injectors": {
+        "defaultRequire": 1
+    },
+    "overwrites": {
+        "requireAnnotations": true
+    }
+}

@@ -1,0 +1,230 @@
+package com.yori3o.yo_relics.common.config;
+
+import com.yori3o.yo_relics.common.YoRelics;
+import com.yori3o.yo_relics.impl.PlatformUtil;
+import dev.isxander.yacl3.config.v2.api.ConfigClassHandler;
+import dev.isxander.yacl3.config.v2.api.SerialEntry;
+import dev.isxander.yacl3.config.v2.api.autogen.AutoGen;
+import dev.isxander.yacl3.config.v2.api.autogen.FloatSlider;
+import dev.isxander.yacl3.config.v2.api.autogen.IntSlider;
+import dev.isxander.yacl3.config.v2.api.serializer.GsonConfigSerializerBuilder;
+import net.minecraft.resources.Identifier;
+
+public class CommonConfig {
+
+  public static ConfigClassHandler<CommonConfig> HANDLER =
+      ConfigClassHandler.createBuilder(CommonConfig.class)
+          .id(Identifier.fromNamespaceAndPath(YoRelics.MOD_ID, "common_config"))
+          .serializer(
+              config ->
+                  GsonConfigSerializerBuilder.create(config)
+                      .setPath(PlatformUtil.getConfigDir().resolve("yo_relics-common.json5"))
+                      .setJson5(true)
+                      .build())
+          .build();
+
+  @AutoGen(group = "jewelry", category = "common")
+  @FloatSlider(min = 0, max = 10, step = 0.01f)
+  @SerialEntry
+  public float amethystRingOxygenBonus = 0.6f;
+
+  @AutoGen(group = "jewelry", category = "common")
+  @FloatSlider(min = 0, max = 10, step = 0.01f)
+  @SerialEntry
+  public float diamondRingDamageBonus = 1f;
+
+  @AutoGen(group = "jewelry", category = "common")
+  @FloatSlider(min = 0, max = 10, step = 1f)
+  @SerialEntry
+  public float emeraldRingHealthBonus = 2f;
+
+  @AutoGen(group = "jewelry", category = "common")
+  @FloatSlider(min = 0, max = 10, step = 1f)
+  @SerialEntry
+  public float netheriteRingArmorBonus = 3f;
+
+  @AutoGen(group = "jewelry", category = "common")
+  @FloatSlider(min = 0, max = 2, step = 0.01f)
+  @SerialEntry
+  public float quartzRingBlockBreakSpeedBonus = 0.15f;
+
+  @AutoGen(group = "jewelry", category = "common")
+  @FloatSlider(min = 0, max = 1, step = 0.01f)
+  @SerialEntry
+  public float goldenAgletSpeedBonus = 0.05f;
+
+  @AutoGen(group = "jewelry", category = "common")
+  @IntSlider(min = 0, max = 10, step = 1)
+  @SerialEntry
+  public int amethystAgletSafeFallDistanceBonus = 2;
+
+  @AutoGen(group = "shields", category = "common")
+  @FloatSlider(min = 0, max = 10, step = 1f)
+  @SerialEntry
+  public float distortedShieldArmorBonus = 2f;
+
+  @AutoGen(group = "shields", category = "common")
+  @FloatSlider(min = 0, max = 10, step = 1f)
+  @SerialEntry
+  public float frostyShieldArmorBonus = 7f;
+
+  @AutoGen(group = "shields", category = "common")
+  @FloatSlider(min = 0, max = 1, step = 0.1f)
+  @SerialEntry
+  public float frostyShieldKnockbackResistanceBonus = 0.2f;
+
+  @AutoGen(group = "shields", category = "common")
+  @FloatSlider(min = -1, max = 1, step = 0.01f)
+  @SerialEntry
+  public float frostyShieldSpeedBonus = -0.15f;
+
+  @AutoGen(group = "shields", category = "common")
+  @FloatSlider(min = 0, max = 10, step = 1f)
+  @SerialEntry
+  public float netheriteShieldArmorBonus = 4f;
+
+  @AutoGen(group = "shields", category = "common")
+  @FloatSlider(min = 0, max = 1f, step = 0.1f)
+  @SerialEntry
+  public float netheriteShieldKnockbackResistanceBonus = 1f;
+
+  @AutoGen(group = "shields", category = "common")
+  @FloatSlider(min = 0, max = 1, step = 0.1f)
+  @SerialEntry
+  public float celestialAegisKnockbackResistanceBonus = 1f;
+
+  @AutoGen(group = "shields", category = "common")
+  @FloatSlider(min = 0, max = 10, step = 1f)
+  @SerialEntry
+  public float celestialAegisArmorBonus = 8f;
+
+  @AutoGen(group = "shields", category = "common")
+  @FloatSlider(min = 0, max = 10, step = 1f)
+  @SerialEntry
+  public float celestialAegisHealthBonus = 4f;
+
+  @AutoGen(group = "shields", category = "common")
+  @IntSlider(min = 0, max = 30, step = 1)
+  @SerialEntry
+  public int dashDistortedShieldCooldown = 5;
+
+  @AutoGen(group = "shields", category = "common")
+  @IntSlider(min = 0, max = 30, step = 1)
+  @SerialEntry
+  public int dashCelestialAegisCooldown = 4;
+
+  @AutoGen(group = "relics", category = "common")
+  @FloatSlider(min = 0, max = 1, step = 0.01f)
+  @SerialEntry
+  public float fallenArcherQuiverDamageBonus = 0.1f;
+
+  @AutoGen(group = "relics", category = "common")
+  @FloatSlider(min = 0, max = 1, step = 0.01f)
+  @SerialEntry
+  public float fallenArcherQuiverStealthBonus = 0.2f;
+
+  @AutoGen(group = "relics", category = "common")
+  @FloatSlider(min = 0, max = 1, step = 0.01f)
+  @SerialEntry
+  public float fallenArcherQuiverSaveArrowChance = 0.3f;
+
+  @AutoGen(group = "relics", category = "common")
+  @FloatSlider(min = -1, max = 1, step = 0.01f)
+  @SerialEntry
+  public float sunAmuletSpellDamageBonus = 0.05f;
+
+  @AutoGen(group = "relics", category = "common")
+  @FloatSlider(min = 0, max = 10, step = 1f)
+  @SerialEntry
+  public float hunterBeltArmorBonus = 1f;
+
+  @AutoGen(group = "relics", category = "common")
+  @IntSlider(min = 0, max = 100, step = 1)
+  @SerialEntry
+  public int hunterBeltLootingChanceBonus = 40;
+
+  @AutoGen(group = "relics", category = "common")
+  @FloatSlider(min = 0, max = 10, step = 1f)
+  @SerialEntry
+  public float reinforcedHunterBeltArmorBonus = 2f;
+
+  @AutoGen(group = "relics", category = "common")
+  @IntSlider(min = 0, max = 100, step = 1)
+  @SerialEntry
+  public int reinforcedHunterBeltLootingChanceBonus = 60;
+
+  @AutoGen(group = "relics", category = "common")
+  @IntSlider(min = 0, max = 10, step = 1)
+  @SerialEntry
+  public int reinforcedHunterBeltAmuletSlotBonus = 1;
+
+  @AutoGen(group = "relics", category = "common")
+  @IntSlider(min = 0, max = 400, step = 1)
+  @SerialEntry
+  public int voidAmuletCooldown = 180;
+
+  @AutoGen(group = "relics", category = "common")
+  @IntSlider(min = -10, max = 10, step = 1)
+  @SerialEntry
+  public int voidAmuletHealthReduction = -1;
+
+  @AutoGen(group = "relics", category = "common")
+  @FloatSlider(min = -1, max = 1, step = 0.01f)
+  @SerialEntry
+  public float ancientWisdomSpellCooldown = -0.07f;
+
+  @AutoGen(group = "spellbooks", category = "common")
+  @IntSlider(min = 0, max = 30, step = 1)
+  @SerialEntry
+  public int fireSpellCooldown = 8;
+
+  @AutoGen(group = "spellbooks", category = "common")
+  @IntSlider(min = 0, max = 40, step = 1)
+  @SerialEntry
+  public int fireSpellXpCost = 3;
+
+  @AutoGen(group = "spellbooks", category = "common")
+  @IntSlider(min = 0, max = 10, step = 1)
+  @SerialEntry
+  public int fireSpellDamage = 5;
+
+  @AutoGen(group = "spellbooks", category = "common")
+  @IntSlider(min = 0, max = 30, step = 1)
+  @SerialEntry
+  public int frostySpellCooldown = 10;
+
+  @AutoGen(group = "spellbooks", category = "common")
+  @IntSlider(min = 0, max = 40, step = 1)
+  @SerialEntry
+  public int frostySpellXpCost = 4;
+
+  @AutoGen(group = "spellbooks", category = "common")
+  @IntSlider(min = 0, max = 10, step = 1)
+  @SerialEntry
+  public int frostySpellDamage = 6;
+
+  @AutoGen(group = "spellbooks", category = "common")
+  @IntSlider(min = 0, max = 30, step = 1)
+  @SerialEntry
+  public int natureSpellCooldown = 11;
+
+  @AutoGen(group = "spellbooks", category = "common")
+  @IntSlider(min = 0, max = 40, step = 1)
+  @SerialEntry
+  public int natureSpellXpCost = 7;
+
+  @AutoGen(group = "spellbooks", category = "common")
+  @IntSlider(min = 0, max = 10, step = 1)
+  @SerialEntry
+  public int natureSpellDamage = 9;
+
+  @AutoGen(group = "crimson_covenant_ring", category = "common")
+  @FloatSlider(min = 0, max = 5, step = 0.01f)
+  @SerialEntry
+  public float crimsonCovenantRingDamageMultiplier = 1.40f;
+
+  @AutoGen(group = "crimson_covenant_ring", category = "common")
+  @IntSlider(min = -10, max = 10, step = 1)
+  @SerialEntry
+  public int crimsonCovenantRingHealthReduction = -1;
+}

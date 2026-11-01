@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "yo_relics:golden_aglet",
+    "B": "minecraft:amethyst_shard"
+  },
+  "pattern": [
+    " B ",
+    "BAB",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "yo_relics:amethyst_aglet"
+  }
+}

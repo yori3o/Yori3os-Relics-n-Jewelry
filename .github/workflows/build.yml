@@ -1,0 +1,28 @@
+name: Build and verify
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: |
+            21
+            25
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: gradle/actions/setup-gradle@v4
+      - run: python tools/check_text_encoding.py
+      - run: bash ./gradlew buildAndCollect --console=plain
+      - run: python tools/test_regressions.py
+      - run: bash ./gradlew :26.3-fabric:runServer -I tools/game-regression.init.gradle --no-configuration-cache --console=plain
+      - run: python tools/verify_artifacts.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yo-relics-matrix
+          path: |
+            build/libs/
+            build/verification/

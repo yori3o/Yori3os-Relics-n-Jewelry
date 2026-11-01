@@ -1,0 +1,8 @@
+{
+  "icon": "yo_relics:container/slots/spellbook",
+  "order": -512,
+  "validator_predicates": [
+    "trinkets:tag"
+  ],
+  "amount": 2
+}

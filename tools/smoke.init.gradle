@@ -1,0 +1,7 @@
+allprojects {
+    tasks.withType(JavaExec).configureEach {
+        standardInput = System.in
+        def smokeDirectory = providers.gradleProperty('relics.smokeDir').orNull
+        if (name == 'runServer' && smokeDirectory != null) workingDir(rootProject.file(smokeDirectory))
+    }
+}

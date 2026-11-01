@@ -1,0 +1,12 @@
+gradle.projectsEvaluated {
+    def p = gradle.rootProject.findProject(':1.21.1-neoforge')
+    if (p == null) return
+    p.tasks.register('exportCuriosRegressionClasspath') {
+        dependsOn(p.tasks.named('classes'))
+        doLast {
+            def output = p.rootProject.file('build/verification/curios-classpath.txt')
+            output.parentFile.mkdirs()
+            output.text = p.sourceSets.main.runtimeClasspath.asPath
+        }
+    }
+}

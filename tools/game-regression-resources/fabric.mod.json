@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "yo_relics_regression",
+  "version": "1",
+  "environment": "server",
+  "entrypoints": {
+    "fabric-gametest": [
+      "com.yori3o.yo_relics.tests.RelicRegressionTests",
+      "com.yori3o.yo_relics.tests.SpellLightingTests"
+    ],
+    "main": [
+      "com.yori3o.yo_relics.tests.RegressionItems"
+    ]
+  },
+  "depends": {
+    "yo_relics": "*",
+    "fabric-gametest-api-v1": "*"
+  }
+}

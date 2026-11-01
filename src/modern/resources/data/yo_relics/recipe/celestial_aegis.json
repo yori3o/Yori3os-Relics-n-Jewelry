@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "yo_relics:netherite_shield",
+    "B": "yo_relics:distorted_shield",
+    "C": "yo_relics:frosty_shield",
+    "D": "minecraft:nether_star",
+    "E": "minecraft:netherite_ingot",
+    "F": "minecraft:echo_shard"
+  },
+  "pattern": [
+    "FDF",
+    "ABC",
+    "FEF" 
+  ],
+  "result": {
+    "count": 1,
+    "id": "yo_relics:celestial_aegis"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "yo_relics:netherite_shield"
+    },
+    "B": {
+      "item": "yo_relics:distorted_shield"
+    },
+    "C": {
+      "item": "yo_relics:frosty_shield"
+    },
+    "D": {
+      "item": "minecraft:nether_star"
+    },
+    "E": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "F": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "pattern": [
+    "FDF",
+    "ABC",
+    "FEF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "yo_relics:celestial_aegis"
+  }
+}

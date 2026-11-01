@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "minecraft:enchanted_book"
+    },
+    "B": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "C": {
+      "item": "minecraft:experience_bottle"
+    },
+    "D": {
+      "item": "minecraft:flowering_azalea"
+    },
+    "E": {
+      "item": "minecraft:rabbit_foot"
+    },
+    "F": {
+      "item": "minecraft:turtle_scute"
+    },
+    "G": {
+      "item": "minecraft:mangrove_propagule"
+    }
+  },
+  "pattern": [
+    "DCE",
+    "BAB",
+    "FCG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "yo_relics:nature_spellbook"
+  }
+}
