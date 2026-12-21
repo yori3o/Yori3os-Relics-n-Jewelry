@@ -21,6 +21,7 @@ jobs:
       - run: bash ./gradlew :26.3-fabric:runServer -I tools/game-regression.init.gradle --no-configuration-cache --console=plain
       - run: python tools/verify_artifacts.py
       - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch'
         with:
           name: yo-relics-matrix
           path: |

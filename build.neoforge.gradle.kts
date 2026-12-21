@@ -33,6 +33,7 @@ repositories {
 dependencies {
     implementation("maven.modrinth:yacl:${property("deps.yacl")}")
     implementation("maven.modrinth:${if (sc.current.parsed >= "26.1") "trinkets-updated" else "curios"}:${property("deps.trinkets")}")
+    if (sc.current.parsed >= "26.1") compileOnly("maven.modrinth:curios:${property("deps.curios")}")
     compileOnly("maven.modrinth:geckolib:${property("deps.geckolib")}")
     if (providers.gradleProperty("relics.withGecko").orNull == "true") runtimeOnly("maven.modrinth:geckolib:${property("deps.geckolib")}")
 }
@@ -68,13 +69,16 @@ sourceSets.main.get().resources.srcDir(rootProject.file(
     if (sc.current.parsed >= "26.1") "src/neoforge/modern/resources" else "src/neoforge/legacy/resources"
 ))
 
+if (sc.current.parsed >= "26.1") {
+    sourceSets.main.get().resources.srcDir(rootProject.file("src/neoforge/legacy/resources"))
+}
+
 java {
     withSourcesJar()
     targetCompatibility = requiredJava
     sourceCompatibility = requiredJava
 
     toolchain {
-        vendor = JvmVendorSpec.ADOPTIUM
         languageVersion = JavaLanguageVersion.of(requiredJava.majorVersion)
     }
 }
@@ -98,7 +102,7 @@ tasks {
             register("neo_loader", sc.properties["deps.neo_loader"])
         }
 
-        filesMatching("META-INF/neoforge.mods.toml") { expand(props + mapOf("trinkets_id" to if (modern) "trinkets_updated" else "curios")) }
+        filesMatching("META-INF/neoforge.mods.toml") { expand(props + mapOf("accessory_dependency" to if (modern) "optional" else "required")) }
 
         val clientMixins = "\"PlayerClientMixin\", \"MouseHandlerMixin\", \"SpellParticleAccess\", \"SpellClientLevelMixin\""
         val mixinJava = "JAVA_${requiredJava.majorVersion}"

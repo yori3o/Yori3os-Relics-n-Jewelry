@@ -2,10 +2,10 @@
 mod.id = "yo_relics"
 mod.name = "Yori3o's Relics n Jewelry"
 mod.group = "com.yori3o"
-mod.version = "0.5.0"
+mod.version = "0.6.0"
 
-deps.fabric_loader = "0.19.5"
-loomx.loom_version = "1.18-SNAPSHOT"
+deps.fabric_loader = "0.20.1"
+loomx.loom_version = "1.19.7"
 
 ["1.21.1"]
 # List of releases to be marked compatible on Modrinth/Curseforge
@@ -44,11 +44,12 @@ deps.modmenu = "18.0.2"
 
 
 [neoforge."26.1"]
+deps.curios = "afbhPndf"
 # Matches the exact 26.1 NeoForge API, before the 26.1.1 tooltip overhaul.
 deps.trinkets = "9wSHV6li"
 deps.geckolib = "ScUAwGRA"
 mod.mc_compat = "[26.1,26.1.2]"
-deps.neo_loader = "26.1.0.19-beta"
+deps.neo_loader = "26.1.2.116"
 deps.yacl = "3.9.7+26.1-neoforge"
 
 
@@ -66,6 +67,7 @@ deps.modmenu = "20.0.3"
 
 
 [neoforge."26.2"]
+deps.curios = "ocDAvbe8"
 deps.trinkets = "YH8OYfzQ"
 deps.geckolib = "IEGPh4CJ"
 mod.mc_compat = "[26.2, 26.3)"
@@ -87,8 +89,30 @@ deps.modmenu = "21.0.0"
 
 
 [neoforge."26.3"]
+deps.curios = "bSnCUKKF"
 deps.trinkets = "lVR1OKgV"
 deps.geckolib = "2s1O42FX"
 mod.mc_compat = "[26.3, 26.4)"
-deps.neo_loader = "26.3.0.13-beta"
+deps.neo_loader = "26.3.0.119"
 deps.yacl = "3.9.7+26.3-neoforge"
+
+["26.4"]
+mod.mc_releases = ["26.4", "26.4.1"]
+
+
+[fabric."26.4"]
+deps.trinkets = "vL6jFN3i"
+deps.geckolib = "bIvIVKMZ"
+mod.mc_compat = "~26.4"
+deps.fabric_api = "0.170.0+26.4.1"
+deps.yacl = "3.9.12+26.4-fabric"
+deps.modmenu = "22.0.0-rc.3"
+
+
+[neoforge."26.4"]
+deps.curios = "kSx3HRFK"
+deps.trinkets = "vL6jFN3i"
+deps.geckolib = "3V1iuSrS"
+mod.mc_compat = "[26.4, 26.5)"
+deps.neo_loader = "26.4.1.4-beta"
+deps.yacl = "3.9.12+26.4-neoforge"

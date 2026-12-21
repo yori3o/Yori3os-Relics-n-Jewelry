@@ -24,6 +24,21 @@ stonecutter parameters {
     dependencies["fapi"] = properties.getOrNull<String>("deps.fabric_api") ?: "0"
 
     replacements {
+        string(current.parsed >= "26.4") {
+            replace("RegisterGuiLayersEvent", "RegisterHudLayersEvent")
+        }
+        string(current.parsed >= "26.4") {
+            replace("net.minecraft.client.renderer.RenderPipelines", "net.minecraft.client.renderer.pipeline.RenderPipelines")
+            replace("RenderPipelines.GUI_TEXTURED", "net.minecraft.client.gui.GuiPipeline.TEXTURED")
+            replace("ByteBufCodecs.fromCodec(SPELL_LIST_CODEC)", "ByteBufCodecs.fromCodecWithRegistries(SPELL_LIST_CODEC)")
+            replace("forUI(SoundRegistry.RAGE_USED, 1f)", "forUI(net.minecraft.core.Holder.direct(SoundRegistry.RAGE_USED))")
+            replace("forUI(SoundRegistry.RAGE_FILLED, 1f)", "forUI(net.minecraft.core.Holder.direct(SoundRegistry.RAGE_FILLED))")
+            replace("SpellMenuWidget::extractRenderState", "gui -> SpellMenuWidget.extractRenderState(gui, gui.deltaTracker())")
+            replace("DashCooldownWidget::extractRenderState", "gui -> DashCooldownWidget.extractRenderState(gui, gui.deltaTracker())")
+            replace("VoidAmuletCooldownWidget::extractRenderState", "gui -> VoidAmuletCooldownWidget.extractRenderState(gui, gui.deltaTracker())")
+            replace("RageBarWidget::extractRenderState", "gui -> RageBarWidget.extractRenderState(gui, gui.deltaTracker())")
+            replace("SpellCooldownWidget::extractRenderState", "gui -> SpellCooldownWidget.extractRenderState(gui, gui.deltaTracker())")
+        }
         string(current.parsed <= "26.1") {
             replace("getHealthDamage()", "getNewDamage()")
         }

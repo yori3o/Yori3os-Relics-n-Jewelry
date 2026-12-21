@@ -39,9 +39,10 @@ stonecutter {
 
         // See https://stonecutter.kikugie.dev/wiki/start/#choosing-minecraft-versions
         match("1.21.1", "fabric", "neoforge")
-        match("26.1", "fabric", "neoforge")
+        match("26.1", "fabric", "neoforge", version = "26.1.2")
         match("26.2", "fabric", "neoforge")
         match("26.3", "fabric", "neoforge")
+        match("26.4", "fabric", "neoforge", version = "26.4.1")
         vcsVersion = "26.2-fabric"
     }
 }

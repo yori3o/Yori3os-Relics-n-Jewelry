@@ -1,4 +1,4 @@
-"""Verify all eight distributable jars, loader boundaries, resources and class versions."""
+"""Verify all ten distributable jars, loader boundaries, resources and class versions."""
 from pathlib import Path
 import hashlib, json, struct, tomllib
 from zipfile import ZipFile
@@ -13,9 +13,10 @@ def unique_object(pairs):
         result[key] = value
     return result
 results = []
-for mc in ("1.21.1", "26.1", "26.2", "26.3"):
+for mc in ("1.21.1", "26.1", "26.2", "26.3", "26.4"):
     for loader in ("fabric", "neoforge"):
-        jar = ROOT / f"build/libs/{VERSION}/yo_relics-{loader}-{VERSION}+{mc}.jar"
+        game = {"26.4": "26.4.1", "26.1": "26.1.2"}.get(mc, mc)
+        jar = ROOT / f"build/libs/{VERSION}/yo_relics-{loader}-{VERSION}+{game}.jar"
         assert jar.is_file(), f"Missing {jar}"
         sources = jar.with_name(jar.stem + "-sources.jar")
         assert sources.is_file(), f"Missing {sources}"
@@ -78,7 +79,10 @@ for mc in ("1.21.1", "26.1", "26.2", "26.3"):
                 dependencies = {row["modId"]: row for row in metadata["dependencies"]["yo_relics"]}
                 assert dependencies["minecraft"]["versionRange"] == CONFIG[loader][mc]["mod"]["mc_compat"]
                 assert dependencies["neoforge"]["versionRange"] == f'[{CONFIG[loader][mc]["deps"]["neo_loader"]},)'
-                assert ("curios" if mc == "1.21.1" else "trinkets_updated") in dependencies
+                assert "curios" in dependencies
+                if mc != "1.21.1":
+                    assert "trinkets_updated" in dependencies
+                    assert "data/yo_relics/curios/entities/player.json" in names
                 assert "fabric.mod.json" not in names
                 if mc == "1.21.1":
                     assert "data/yo_relics/curios/entities/player.json" in names
