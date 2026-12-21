@@ -10,7 +10,10 @@
         "BlockStateBaseMixin",
         "SpellBlockLightMixin"
     ],
-    "client": [${client_mixins}],
+    "client": [
+    "TelemetryLifecycleMixin",
+    "TelemetryOptionsMixin",
+    ${client_mixins}],
     "injectors": {
         "defaultRequire": 1
     },
