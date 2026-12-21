@@ -16,6 +16,13 @@ import static java.nio.file.StandardOpenOption.*;
 
 public final class ModTelemetry {
     private static final Gson JSON = new Gson();
+    private static final java.util.regex.Pattern SESSION_FILE = java.util.regex.Pattern.compile(
+        "[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}\\.json");
+
+    private static DirectoryStream<Path> sessionFiles(Path dir) throws IOException {
+        return Files.newDirectoryStream(dir, path -> SESSION_FILE.matcher(path.getFileName().toString()).matches());
+    }
+
     private static final URI API = URI.create("https://yori3o.com/api/mod-telemetry/v1/");
     private static final class Transport {
         static final HttpClient HTTP = HttpClient.newBuilder()
@@ -227,7 +234,7 @@ public final class ModTelemetry {
     }
 
     private void retryOld() {
-        try (DirectoryStream<Path> files=Files.newDirectoryStream(dir,"????????-????-????-????-????????????.json")) {
+        try (DirectoryStream<Path> files=sessionFiles(dir)) {
             int budget=8;
             for (Path path:files) {
                 if (disabled || budget==0 || finished) return;
@@ -283,7 +290,7 @@ public final class ModTelemetry {
     private static void clearSessions(Path dir) throws IOException {
         if (!Files.isDirectory(dir)) return;
         Files.deleteIfExists(dir.resolve("checkpoint.tmp"));
-        try (DirectoryStream<Path> files=Files.newDirectoryStream(dir,"????????-????-????-????-????????????.json")) {
+        try (DirectoryStream<Path> files=sessionFiles(dir)) {
             for (Path path:files) Files.deleteIfExists(path);
         }
     }
