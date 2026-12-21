@@ -32,7 +32,7 @@
   "depends": {
     "minecraft": "${minecraft}",
     "java": ">=${java_version}",
-    "fabricloader": ">=${loader}",
+    "fabricloader": "*",
     "fabric-api": "*",
     "${trinkets_id}": "*",
     "yet_another_config_lib_v3": "*"

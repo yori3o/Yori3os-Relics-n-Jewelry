@@ -63,6 +63,8 @@ for mc in ("1.21.1", "26.1", "26.2", "26.3", "26.4"):
             if loader == "fabric":
                 metadata = resources["fabric.mod.json"]
                 assert metadata["id"] == "yo_relics" and metadata["version"] == VERSION
+                assert metadata["depends"]["fabricloader"] == "*"
+                assert metadata["depends"]["fabric-api"] == "*"
                 assert metadata["depends"]["minecraft"] == CONFIG[loader][mc]["mod"]["mc_compat"]
                 assert ("trinkets" if mc == "1.21.1" else "trinkets_updated") in metadata["depends"]
                 assert "META-INF/neoforge.mods.toml" not in names
@@ -78,7 +80,9 @@ for mc in ("1.21.1", "26.1", "26.2", "26.3", "26.4"):
                 assert metadata["mods"][0]["version"] == VERSION
                 dependencies = {row["modId"]: row for row in metadata["dependencies"]["yo_relics"]}
                 assert dependencies["minecraft"]["versionRange"] == CONFIG[loader][mc]["mod"]["mc_compat"]
-                assert dependencies["neoforge"]["versionRange"] == f'[{CONFIG[loader][mc]["deps"]["neo_loader"]},)'
+                deps = CONFIG[loader][mc]["deps"]
+                minimum = deps.get("neo_min", deps["neo_loader"])
+                assert dependencies["neoforge"]["versionRange"] == f'[{minimum},)'
                 assert "curios" in dependencies
                 if mc != "1.21.1":
                     assert "trinkets_updated" in dependencies

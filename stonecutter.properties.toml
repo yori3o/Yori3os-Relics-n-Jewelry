@@ -50,6 +50,7 @@ deps.trinkets = "9wSHV6li"
 deps.geckolib = "ScUAwGRA"
 mod.mc_compat = "[26.1,26.1.2]"
 deps.neo_loader = "26.1.2.116"
+deps.neo_min = "26.1.0.19-beta"
 deps.yacl = "3.9.7+26.1-neoforge"
 
 
@@ -94,6 +95,7 @@ deps.trinkets = "lVR1OKgV"
 deps.geckolib = "2s1O42FX"
 mod.mc_compat = "[26.3, 26.4)"
 deps.neo_loader = "26.3.0.119"
+deps.neo_min = "26.3.0.13-beta"
 deps.yacl = "3.9.7+26.3-neoforge"
 
 ["26.4"]
@@ -115,5 +117,5 @@ deps.trinkets = "vL6jFN3i"
 deps.geckolib = "3V1iuSrS"
 mod.mc_compat = "[26.4, 26.5)"
 deps.neo_loader = "26.4.1.4-beta"
-deps.neo_min = "26.4.0.34-beta"
+deps.neo_min = "26.4"
 deps.yacl = "3.9.12+26.4-neoforge"

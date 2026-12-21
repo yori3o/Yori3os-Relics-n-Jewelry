@@ -120,7 +120,6 @@ tasks {
             register("name", sc.properties["mod.name"])
             register("version", sc.properties["mod.version"])
             register("minecraft", sc.properties["mod.mc_compat"])
-            register("loader", Regex("\\d+\\.\\d+").find(sc.properties.get<String>("deps.fabric_loader"))!!.value)
         }
 
         filesMatching("fabric.mod.json") { expand(props + mapOf("java_version" to javaVersion, "trinkets_id" to if (modern) "trinkets_updated" else "trinkets")) }
