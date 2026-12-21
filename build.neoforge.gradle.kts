@@ -99,7 +99,7 @@ tasks {
             register("name", sc.properties["mod.name"])
             register("version", sc.properties["mod.version"])
             register("minecraft", sc.properties["mod.mc_compat"])
-            register("neo_loader", sc.properties["deps.neo_loader"])
+            register("neo_loader", sc.properties.getOrNull<String>("deps.neo_min") ?: sc.properties["deps.neo_loader"])
         }
 
         filesMatching("META-INF/neoforge.mods.toml") { expand(props + mapOf("accessory_dependency" to if (modern) "optional" else "required")) }
