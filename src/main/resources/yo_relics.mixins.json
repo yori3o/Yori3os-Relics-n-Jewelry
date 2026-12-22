@@ -12,7 +12,6 @@
     ],
     "client": [
     "TelemetryLifecycleMixin",
-    "TelemetryOptionsMixin",
     ${client_mixins}],
     "injectors": {
         "defaultRequire": 1

@@ -1,5 +1,6 @@
 package com.yori3o.yo_relics.common.config;
 
+import com.yori3o.yo_relics.telemetry.TelemetryOptions;
 import dev.isxander.yacl3.api.ConfigCategory;
 import dev.isxander.yacl3.api.YetAnotherConfigLib;
 import java.util.ArrayList;
@@ -19,7 +20,7 @@ public final class ConfigScreenFactory {
       categories.addAll(ServerConfig.HANDLER.generateGui().categories());
     }
 
-    categories.add(ClientConfig.HANDLER.generateGui().categories().getFirst());
+    categories.add(TelemetryOptions.append(ClientConfig.HANDLER.generateGui().categories().getFirst()));
 
     return YetAnotherConfigLib.createBuilder()
         .title(Component.literal("Yori3o's Relics 'n Jewelry"))
