@@ -11,7 +11,6 @@
         "SpellBlockLightMixin"
     ],
     "client": [
-    "TelemetryLifecycleMixin",
     ${client_mixins}],
     "injectors": {
         "defaultRequire": 1
