@@ -1,6 +1,7 @@
 //? if neoforge && >=26.1 {
 /*package com.yori3o.yo_relics.impl;
 import com.yori3o.yo_relics.common.accessory.*;
+import com.yori3o.yo_relics.common.init.ItemRegistry;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
@@ -63,6 +64,28 @@ public final class ModernCurios {
             }
         });
     }
+    // Curios queues stacks from removed slots during datapack sync, before player login.
+    // Consume only our orphaned footwear before Curios processes the queue on the first tick.
+    public static void returnLegacyFootwear(net.minecraft.server.level.ServerPlayer player) {
+        var type = top.theillusivec4.curios.impl.CuriosRegistry.INVENTORY.get();
+        if (!player.hasData(type)) return;
+        var pending = player.getData(type).getDroppingStacks().iterator();
+        while (pending.hasNext()) {
+            var stack = pending.next();
+            if (stack.isEmpty()) continue;
+            var item = stack.getItem();
+            if (item != ItemRegistry.GOLDEN_AGLET.get() && item != ItemRegistry.AMETHYST_AGLET.get()
+                && item != ItemRegistry.WATER_WALKING_BOOTS.get()) continue;
+            pending.remove();
+            // The vanilla inventory helper drops any overflow at the player's position.
+            //? if >=26.3 {
+            player.getInventory().placeItemBackInInventory(stack, net.minecraft.util.Prediction.SERVER_ONLY);
+            //? } else {
+            //player.getInventory().placeItemBackInInventory(stack);
+            //? }
+        }
+    }
+
     public static void register() {
         for (var item : BuiltInRegistries.ITEM) if (item instanceof AccessoryBehavior behavior) {
             CuriosApi.registerCurio(item, new ICurioItem() {

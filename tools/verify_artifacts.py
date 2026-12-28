@@ -99,7 +99,9 @@ for mc in ("1.21.1", "26.1", "26.2", "26.3", "26.4"):
                 assert slots.count("feet") == 1
                 for old in ("aglet", "shoes"):
                     assert old not in slots
-                    assert base + "slots/" + old + ".json" not in names
+                    # 26.x needs the old type to deserialize existing saves. Never equip it.
+                    legacy_type = base + "slots/" + old + ".json"
+                    assert (legacy_type in names) == (mc != "1.21.1")
                     assert tags + old + ".json" not in names
                 feet = resources[base + "slots/feet.json"]
                 assert feet["size"] == 2

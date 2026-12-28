@@ -44,6 +44,9 @@ public final class YoRelicsNeoForge {
   });
   NeoForge.EVENT_BUS.addListener((PlayerEvent.PlayerLoggedInEvent event) -> {
    if (event.getEntity() instanceof ServerPlayer player) {
+    //? if >=26.1 {
+    if (net.neoforged.fml.ModList.get().isLoaded("curios")) ModernCurios.returnLegacyFootwear(player);
+    //? }
     ServerSender.sendCommonConfig(player, com.yori3o.yo_relics.common.config.GameRules.server());
     EventsHandler.onPlayerJoin(player);
    }
