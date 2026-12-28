@@ -3,11 +3,10 @@
     "minecraft:player"
   ],
   "slots": [
-    "aglet",
+    "feet",
     "amulet",
     "belt",
     "ring",
-    "shoes",
     "spellbook"
   ]
 }

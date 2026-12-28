@@ -2,7 +2,7 @@
 mod.id = "yo_relics"
 mod.name = "Yori3o's Relics n Jewelry"
 mod.group = "com.yori3o"
-mod.version = "0.6.0"
+mod.version = "0.6.1"
 
 deps.fabric_loader = "0.20.1"
 loomx.loom_version = "1.19.7"

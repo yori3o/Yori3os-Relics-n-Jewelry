@@ -178,9 +178,11 @@
 
   "trinkets.slot.other.amulet": "Amulet",
   "trinkets.slot.other.spellbook": "Spellbook",
-  "curios.identifier.aglet": "Aglet",
+  "curios.modifiers.feet": "When worn on feet:",
+  "curios.modifiers.amulet": "When worn as an amulet:",
+  "curios.modifiers.spellbook": "When equipped as a spellbook:",
   "curios.identifier.amulet": "Amulet",
-  "curios.identifier.shoes": "Footwear",
+  "curios.identifier.feet": "Footwear",
   "curios.identifier.spellbook": "Spellbook",
   "item_group.yo_relics": "Yori3o's Relics 'n Jewelry",
 

@@ -178,9 +178,11 @@
 
   "trinkets.slot.other.amulet": "Амулет",
   "trinkets.slot.other.spellbook": "Книга заклинаний",
-  "curios.identifier.aglet": "Эглет",
+  "curios.modifiers.feet": "Когда надето на ноги:",
+  "curios.modifiers.amulet": "Когда надето как амулет:",
+  "curios.modifiers.spellbook": "Когда экипирована книга заклинаний:",
   "curios.identifier.amulet": "Амулет",
-  "curios.identifier.shoes": "Обувь",
+  "curios.identifier.feet": "Обувь",
   "curios.identifier.spellbook": "Книга заклинаний",
   "item_group.yo_relics": "Yori3o's Relics 'n Jewelry",
 

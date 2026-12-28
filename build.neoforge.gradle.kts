@@ -93,6 +93,9 @@ tasks {
         }
 
         val modern = sc.current.parsed >= "26.1"
+        filesMatching("data/yo_relics/curios/slots/feet.json") {
+            expand("feet_icon" to if (modern) "curios:slot/empty_feet_slot" else "minecraft:item/empty_armor_slot_boots")
+        }
         val javaVersion = requiredJava.majorVersion
         val props = buildMap {
             register("id", sc.properties["mod.id"])

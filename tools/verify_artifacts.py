@@ -92,6 +92,25 @@ for mc in ("1.21.1", "26.1", "26.2", "26.3", "26.4"):
                     assert "data/yo_relics/curios/entities/player.json" in names
                     assert "data/trinkets/entities/yo_relics.json" not in names
                 else: assert "data/trinkets/entities/yo_relics.json" in names
+            if loader == "neoforge":
+                base = "data/yo_relics/curios/"
+                tags = "data/curios/tags/item/"
+                slots = resources[base + "entities/player.json"]["slots"]
+                assert slots.count("feet") == 1
+                for old in ("aglet", "shoes"):
+                    assert old not in slots
+                    assert base + "slots/" + old + ".json" not in names
+                    assert tags + old + ".json" not in names
+                feet = resources[base + "slots/feet.json"]
+                assert feet["size"] == 2
+                assert feet["icon"] == ("minecraft:item/empty_armor_slot_boots" if mc == "1.21.1"
+                                        else "curios:slot/empty_feet_slot")
+                assert set(resources[tags + "feet.json"]["values"]) == {
+                    "yo_relics:golden_aglet", "yo_relics:amethyst_aglet", "yo_relics:water_walking_boots"}
+                for slot in slots:
+                    icon = resources[base + "slots/" + slot + ".json"]["icon"]
+                    if icon.startswith("yo_relics:"):
+                        assert "assets/yo_relics/textures/" + icon.split(":")[1] + ".png" in names
             if mc == "1.21.1":
                 slot_prefix = "data/trinkets/slots/" if loader == "fabric" else "data/yo_relics/curios/slots/"
                 for path, slot in resources.items():
